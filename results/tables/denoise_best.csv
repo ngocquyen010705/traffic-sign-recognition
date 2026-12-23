@@ -1,0 +1,7 @@
+noise,level,best_psnr,psnr,best_ssim,ssim,psnr_none
+gaussian,10.0,bilateral,33.684,bilateral,0.944,28.315
+gaussian,20.0,gauss5_s1,28.595,gauss5_s1,0.858,22.535
+gaussian,30.0,gauss5_s1,26.566,gauss5_s1,0.788,19.274
+salt_pepper,0.02,median3,36.21,median3,0.976,21.766
+salt_pepper,0.05,median3,35.1,median3,0.972,17.728
+salt_pepper,0.1,median3,33.005,median3,0.962,14.707

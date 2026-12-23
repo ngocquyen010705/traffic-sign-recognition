@@ -1,0 +1,5 @@
+shape,n,canny_edge_%,harris_gray_rel,harris_hull_abs,poly_vertices,hull_corners=3_%,hull_corners>=2_%,poly=3_%,poly>=7_%
+triangle,1792,17.69,13.76,2.21,3.66,38.3,79.6,52.6,0.3
+inv_triangle,460,15.73,13.07,2.2,3.71,43.7,77.4,50.0,0.0
+circle,3961,16.77,13.61,0.92,5.88,5.6,31.8,2.5,37.5
+octagon,494,23.4,17.44,0.31,7.22,1.2,8.3,0.2,77.9

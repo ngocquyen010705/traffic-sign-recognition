@@ -1,0 +1,7 @@
+filter,D0,overshoot_%,undershoot_%
+ideal_lp,8,9.08,9.08
+gauss_lp,8,0.0,0.0
+ideal_lp,16,8.49,8.49
+gauss_lp,16,0.0,0.0
+ideal_lp,32,6.84,6.84
+gauss_lp,32,0.29,0.29

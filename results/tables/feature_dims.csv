@@ -1,0 +1,10 @@
+feature,cach_tinh,dim_tinh_tay,dim_code,khop
+HOG 48×48,48/8=6 ô -> 6−2+1=5 block -> 5·5·2·2·9,900,900,True
+HOG 64×128,8×16 ô -> 7×15 block × 36,3780,3780,True
+HOG 32×32 (bẫy),4×4 ô -> 3×3 block × 36,324,324,True
+LBP nri_uniform 1 ô,P(P−1)+2 + 1 = 58 + 1,59,59,True
+LBP nri_uniform 3×3,9 × 59,531,531,True
+LBP uniform 3×3 (bẫy),9 × (P+2) = 9 × 10,90,90,True
+LBP default 1 ô,2^8,256,256,True
+HSV 32 bin,3 × 32,96,96,True
+HOG+LBP+HSV,900 + 531 + 96,1527,1527,True

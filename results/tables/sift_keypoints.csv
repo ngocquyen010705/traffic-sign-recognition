@@ -1,0 +1,2 @@
+image,n_images,kp_mean,kp_median,kp_min,kp_max,zero_kp_%,lt5_kp_%
+GTSRB 48×48,7210,21.44,21.0,0,76,7.88,15.44
