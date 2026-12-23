@@ -1,0 +1,26 @@
+variant,layer,type,cong_thuc,tinh_tay,pytorch,khop
+fc,features.0,Conv2d,32×3×3×3 + 32,896,896,True
+fc,features.1,BatchNorm2d,"2×32 (γ, β)",64,64,True
+fc,features.3,Conv2d,32×32×3×3 + 32,9248,9248,True
+fc,features.4,BatchNorm2d,"2×32 (γ, β)",64,64,True
+fc,features.7,Conv2d,64×32×3×3 + 64,18496,18496,True
+fc,features.8,BatchNorm2d,"2×64 (γ, β)",128,128,True
+fc,features.10,Conv2d,64×64×3×3 + 64,36928,36928,True
+fc,features.11,BatchNorm2d,"2×64 (γ, β)",128,128,True
+fc,features.14,Conv2d,128×64×3×3 + 128,73856,73856,True
+fc,features.15,BatchNorm2d,"2×128 (γ, β)",256,256,True
+fc,head.2,Linear,4608×256 + 256,1179904,1179904,True
+fc,head.4,Linear,256×15 + 15,3855,3855,True
+fc,TỔNG,,,1323823,1323823,True
+gap,features.0,Conv2d,32×3×3×3 + 32,896,896,True
+gap,features.1,BatchNorm2d,"2×32 (γ, β)",64,64,True
+gap,features.3,Conv2d,32×32×3×3 + 32,9248,9248,True
+gap,features.4,BatchNorm2d,"2×32 (γ, β)",64,64,True
+gap,features.7,Conv2d,64×32×3×3 + 64,18496,18496,True
+gap,features.8,BatchNorm2d,"2×64 (γ, β)",128,128,True
+gap,features.10,Conv2d,64×64×3×3 + 64,36928,36928,True
+gap,features.11,BatchNorm2d,"2×64 (γ, β)",128,128,True
+gap,features.14,Conv2d,128×64×3×3 + 128,73856,73856,True
+gap,features.15,BatchNorm2d,"2×128 (γ, β)",256,256,True
+gap,head.3,Linear,128×15 + 15,1935,1935,True
+gap,TỔNG,,,141999,141999,True

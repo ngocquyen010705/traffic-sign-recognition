@@ -1,0 +1,8 @@
+kernel,sum,symmetric_180,maxdiff_corr_vs_filter2D,maxdiff_conv_vs_scipy_convolve,maxdiff_conv_vs_corr,conv_equals_minus_corr
+mean3,1.0,True,3e-05,2e-05,0.0,False
+gauss3,1.0,True,0.0,0.0,0.0,False
+sobel_x,0.0,False,0.0,0.0,728.0,True
+prewitt_y,0.0,False,0.0,0.0,598.0,True
+laplace4,0.0,True,0.0,0.0,0.0,False
+sharpen,1.0,True,0.0,0.0,0.0,False
+random5x5,-1.83585,False,0.00031,0.00015,239.8985,False
