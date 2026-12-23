@@ -1,0 +1,5 @@
+model,accuracy,macro_f1,n_params_or_SV,size_kb,infer_ms_per_img,feature_ms_per_img,train_s,total_ms_per_img
+svm_rbf_tuned__hog,0.9453,0.9408,2071800,16724.4,2.024,0.329,1.24,2.353
+mlp256__hog,0.9473,0.9433,234511,3693.5,1.237,0.34,4.03,1.577
+cnn_fc,0.9889,0.9864,1323823,5186.4,1.913,0.0,315.8,1.913
+cnn_gap,0.9766,0.973,141999,569.3,1.774,0.0,362.3,1.774

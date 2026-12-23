@@ -1,0 +1,5 @@
+features,ARI_vs_class,NMI_vs_class,ARI_vs_group4,NMI_vs_group4,NMI_vs_brightness3
+color_hsv,0.0614,0.1699,0.057,0.1358,0.2804
+lbp,0.4621,0.6378,0.3353,0.6082,0.0623
+hog,0.517,0.733,0.3909,0.6755,0.0302
+hog_lbp_hsv,0.5489,0.7455,0.385,0.6743,0.0753

@@ -1,0 +1,5 @@
+features,dim,classifier,explained_var,val_accuracy,val_macro_f1,accuracy,macro_f1,fit_s,predict_ms_per_img,model_kb
+hog,900,knn3,1.0,0.9204,0.9209,0.8997,0.8946,0.04,0.0897,16737.5
+hog,900,svm_rbf,1.0,0.9624,0.9596,0.9453,0.9408,1.26,1.0253,16471.7
+hog,100,knn3,0.8055,0.9269,0.9252,0.8939,0.888,0.28,0.0191,2269.3
+hog,100,svm_rbf,0.8055,0.9634,0.9613,0.9434,0.9385,0.53,0.1179,1974.1

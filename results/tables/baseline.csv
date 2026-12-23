@@ -1,0 +1,3 @@
+experiment,split,n_train,n_test,dim,accuracy,macro_f1,seconds,timestamp
+baseline_gray2304_knn3,track,5674,1536,2304,0.5768,0.565,0.35,2026-11-17T15:13:05
+baseline_gray2304_knn3_randomsplit,random(leaky),5674,1536,2304,0.832,0.8295,0.33,2026-11-17T15:13:06
