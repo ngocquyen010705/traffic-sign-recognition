@@ -1,0 +1,16 @@
+label,class_id,name,group
+0,0,Toc do 20,red_circle
+1,1,Toc do 30,red_circle
+2,2,Toc do 50,red_circle
+3,4,Toc do 70,red_circle
+4,5,Toc do 80,red_circle
+5,11,Uu tien giao lo ke,triangle
+6,13,Nhuong duong,special
+7,14,STOP,special
+8,17,Cam di nguoc chieu,special
+9,18,Nguy hiem khac,triangle
+10,25,Cong truong,triangle
+11,31,Thu hoang,triangle
+12,33,Re phai phia truoc,blue_circle
+13,35,Chi di thang,blue_circle
+14,38,Di ben phai,blue_circle

@@ -1,0 +1,16 @@
+label,class_id,name,group,n,n_tracks,n_train,n_test
+0,0,Toc do 20,red_circle,210,7,150,60
+1,1,Toc do 30,red_circle,500,74,398,102
+2,2,Toc do 50,red_circle,500,75,395,105
+3,4,Toc do 70,red_circle,500,66,398,102
+4,5,Toc do 80,red_circle,500,62,393,107
+5,11,Uu tien giao lo ke,triangle,500,44,395,105
+6,13,Nhuong duong,special,500,72,399,101
+7,14,STOP,special,500,26,391,109
+8,17,Cam di nguoc chieu,special,500,37,392,108
+9,18,Nguy hiem khac,triangle,500,40,394,106
+10,25,Cong truong,triangle,500,50,396,104
+11,31,Thu hoang,triangle,500,26,398,102
+12,33,Re phai phia truoc,blue_circle,500,23,378,122
+13,35,Chi di thang,blue_circle,500,40,397,103
+14,38,Di ben phai,blue_circle,500,69,400,100

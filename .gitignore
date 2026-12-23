@@ -1,0 +1,18 @@
+.venv/
+data/raw/
+data/subset/*.npy
+data/subset/*.npz
+__pycache__/
+.pytest_cache/
+data/features/
+data/models/*
+!data/models/cnn_fc_best.pt
+!data/models/cnn_fc_open16_best.pt
+!data/models/cnn_video16_best.pt
+!data/models/cnn_video16_lan1.pt
+results/day*_log.txt
+data/subset/other.npz
+# video > 100 MB: để trên Drive, không đưa lên GitHub
+data/videos/src/
+data/videos/*.mp4
+outputs/*_annotated.mp4
