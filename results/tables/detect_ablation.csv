@@ -1,0 +1,5 @@
+config,gtsrb_test_cand_recall,gtsrb_test_e2e_acc,street_tp,street_fp,street_fn,street_fp_on_out_of_set,street_precision,street_recall
+"a) Ngày 1: HSV gốc, CNN 15 lớp",0.6803,0.6439,5.0,15.0,2.0,12.0,0.25,0.714
+"b) ứng viên chỉnh trên val, CNN 15 lớp (CẤU HÌNH CUỐI)",0.9245,0.8203,5.0,17.0,2.0,13.0,0.227,0.714
+c) b + luật màu nhất quán,0.9245,0.7715,5.0,15.0,2.0,13.0,0.25,0.714
+d) b + CNN tập mở 16 lớp (thí nghiệm),0.9245,0.7904,3.0,11.0,4.0,9.0,0.214,0.429

@@ -1,0 +1,3 @@
+model,test15_acc,other_test_rejected,n_params,test15_wrongly_rejected
+"cnn_fc (15 lớp, Ngày 5)",0.9889,0.0,1323823,
+cnn_fc_open16 (15 lớp + 'khác'),0.9772,0.9881,1324080,0.015
