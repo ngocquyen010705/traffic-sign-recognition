@@ -1,0 +1,19 @@
+<section id="features">
+<p class="eyebrow">ĐẶC TRƯNG · BÀI 4</p>
+<h2>Tính số chiều bằng tay, rồi đối chiếu code</h2>
+<div class="two">
+<div class="colw">
+<table class="tbl">
+<tr class="head"><th style="width:30%">Đặc trưng</th><th style="width:48%">Cách tính</th><th style="width:22%">Số chiều</th></tr>
+<tr><td>HOG 48×48</td><td>5×5 block × 4 ô × 9 hướng</td><td>900</td></tr>
+<tr><td>LBP 3×3 ô</td><td>9 ô × (58 uniform + 1)</td><td>531</td></tr>
+<tr><td>Histogram HSV</td><td>3 kênh × 32 bin</td><td>96</td></tr>
+<tr class="hl"><td>Ghép cả ba</td><td>900 + 531 + 96</td><td>1.527</td></tr>
+</table>
+<div class="card r" style="--i:0"><h3>Bẫy: LBP "uniform" chỉ có 10 bin</h3><p class="txt">scikit-image cần method="nri_uniform" mới đủ 59 bin. Dùng nhầm: k-NN tụt 73,4% → 53,2%.</p></div>
+</div>
+<img class="fig" src="/_blob/ff7430ae1cf169d4043c146a4749b3fa" alt="Trực quan hóa HOG trên biển 50, nguy hiểm khác và STOP" style="width:640px; height:430px">
+</div>
+<div class="pg"></div>
+<aside>9 trên 9 dòng tính tay khớp với code (feature_dims.csv). SIFT trung bình vẫn có 21 keypoint mỗi ảnh 48×48, nhưng không dùng làm đặc trưng phân loại vì số keypoint thay đổi và SIFT khớp cùng vật thể chứ không khớp cùng loại biển. Harris: OpenCV dùng det trừ kappa nhân trace bình phương.</aside>
+</section>

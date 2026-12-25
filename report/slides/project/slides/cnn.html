@@ -1,0 +1,13 @@
+<section id="cnn">
+<p class="eyebrow">CNN · BÀI 6</p>
+<h2>89% tham số nằm ở một tầng fully connected</h2>
+<div class="stats small">
+<div class="stat" style="--i:0"><p class="num">1.323.823</p><p class="lbl">Tham số, đầu FC: test 98,9%</p></div>
+<div class="stat b" style="--i:1"><p class="num">141.999</p><p class="lbl">Tham số, đầu GAP: test 97,7%</p></div>
+<div class="stat g" style="--i:2"><p class="num">+640</p><p class="lbl">Tham số BatchNorm bảng tính tay bỏ sót</p></div>
+</div>
+<img class="fig" src="/_blob/0433080de6eb0effa39e61cb611452d2" alt="Đường loss và accuracy train, val của CNN FC và GAP" style="width:1664px; height:400px; margin-top:40px">
+<p class="src">Adam, early stopping theo val loss, augmentation chỉ cho train và không lật ngang · cnn_params.csv</p>
+<div class="pg"></div>
+<aside>Ba block conv: 48, 24, 12, 6. Đầu ra 128×6×6 = 4608 vào FC 256: tầng này 1.179.904 tham số. Thay bằng Global Average Pooling còn ít hơn 9,3 lần, chỉ mất 1,2 điểm nhưng hội tụ chậm hơn (epoch 17 so với 10). Không lật ngang vì biển đi bên phải lật thành đi bên trái. Chuẩn hóa bằng mean/std của tập train.</aside>
+</section>

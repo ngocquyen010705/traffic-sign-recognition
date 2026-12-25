@@ -1,0 +1,14 @@
+<section id="preprocess">
+<p class="eyebrow">XỬ LÝ ĐIỂM ẢNH · BÀI 2</p>
+<h2>Cân bằng độ sáng quan trọng hơn khử nhiễu</h2>
+<div class="stats small">
+<div class="stat g" style="--i:0"><p class="num">57,7%</p><p class="lbl">Không tiền xử lý</p></div>
+<div class="stat g" style="--i:1"><p class="num">58,5%</p><p class="lbl">Khử nhiễu median 3×3</p></div>
+<div class="stat b" style="--i:2"><p class="num">70,4%</p><p class="lbl">CLAHE kênh L</p></div>
+<div class="stat" style="--i:3"><p class="num">81,8%</p><p class="lbl">Cân bằng histogram kênh L</p></div>
+</div>
+<img class="fig" src="/_blob/46b0ffc14a42e8f92dde28063dbda4bd" alt="Ảnh tối sau gamma, cân bằng từng kênh RGB (lệch màu), cân bằng kênh L, CLAHE, chuẩn hóa" style="width:1664px; height:400px; margin-top:40px">
+<p class="src">k-NN (k=3) trên ảnh xám 2304 chiều, chỉ đổi bước tiền xử lý · ablation.csv</p>
+<div class="pg"></div>
+<aside>Nguồn lỗi chính của GTSRB là chênh sáng giữa các ảnh, không phải nhiễu. Hình: cân bằng từng kênh R, G, B làm chữ 70 bị ám xanh; phải làm trên kênh L hoặc V. CLAHE chỉ giảm 15% độ lệch sáng giữa các ảnh vì nó là phép cục bộ.</aside>
+</section>

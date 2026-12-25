@@ -1,0 +1,13 @@
+<section id="filters" class="alt">
+<p class="eyebrow">LỌC · MIỀN TẦN SỐ · HÌNH THÁI HỌC · BÀI 3</p>
+<h2>Mỗi loại nhiễu một bộ lọc</h2>
+<div class="cards">
+<div class="card" style="--i:0"><h3>Muối tiêu → median</h3><p class="txt">PSNR 17,7 → 35,1 dB ở 5% nhiễu. Bilateral gần như không đổi.</p></div>
+<div class="card" style="--i:1"><h3>Lọc lý tưởng → Gibbs</h3><p class="txt">Vọt lố 9,1% quanh cạnh; lọc Gauss 0%.</p></div>
+<div class="card r" style="--i:2"><h3>Opening, không erosion</h3><p class="txt">Giảm 77% vùng rác, giữ 81% vật thể (erosion: 54%).</p></div>
+</div>
+<img class="fig" src="/_blob/734e1469fd46fc38b19a4872fbff0b39" alt="Phổ biên độ, lọc lý tưởng và Gauss, hai lỗi quên fftshift và ifftshift" style="width:1664px; height:360px; margin-top:32px">
+<p class="src">denoise.csv · ringing.csv · morph.csv</p>
+<div class="pg"></div>
+<aside>cv2.filter2D thực chất là tương quan; với Sobel, tích chập đúng nghĩa cho kết quả đổi dấu. Hai lỗi miền tần số ở hàng dưới của hình: quên fftshift thì mặt nạ giữ tần số cao, quên ifftshift thì ra bàn cờ đổi dấu chứ không phải đảo 4 góc như tài liệu viết.</aside>
+</section>

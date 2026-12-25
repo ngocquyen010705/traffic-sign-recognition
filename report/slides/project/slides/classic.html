@@ -1,0 +1,19 @@
+<section id="classic">
+<p class="eyebrow">HỌC MÁY CỔ ĐIỂN · BÀI 5</p>
+<h2>Hình dạng thắng kết cấu, kết cấu thắng màu</h2>
+<table class="tbl" style="font-size:30px">
+<tr class="head"><th style="width:22%">Đặc trưng</th><th style="width:15.6%">LogReg</th><th style="width:15.6%">Naive Bayes</th><th style="width:15.6%">k-NN</th><th style="width:15.6%">SVM-RBF</th><th style="width:15.6%">Random Forest</th></tr>
+<tr><td>Màu HSV (96)</td><td>30,5%</td><td>26,5%</td><td>24,3%</td><td>28,6%</td><td>35,1%</td></tr>
+<tr><td>LBP (531)</td><td>88,1%</td><td>77,8%</td><td>70,4%</td><td>88,2%</td><td>90,6%</td></tr>
+<tr class="hl"><td>HOG (900)</td><td>93,9%</td><td>89,1%</td><td>90,0%</td><td>94,5%</td><td>94,2%</td></tr>
+<tr><td>Ghép (1.527)</td><td>95,0%</td><td>86,5%</td><td>86,5%</td><td>94,9%</td><td>94,7%</td></tr>
+</table>
+<div class="cards" style="margin-top:40px">
+<div class="card" style="--i:0"><p class="txt">Naive Bayes giả định các chiều độc lập, sai với HOG.</p></div>
+<div class="card" style="--i:1"><p class="txt">k-NN tụt khi ghép thêm chiều: lời nguyền số chiều.</p></div>
+<div class="card r" style="--i:2"><p class="txt">Quên chuẩn hóa khối khác thang đo: SVM 94,4% → 29,9%.</p></div>
+</div>
+<p class="src">Test accuracy, StandardScaler trong pipeline · results.csv</p>
+<div class="pg"></div>
+<aside>Màu chỉ cho biết nhóm biển (đỏ hay xanh), không phân biệt 50 với 80. Cấu hình tốt nhất chọn theo val là Random Forest trên HOG. GridSearch 5 fold theo track chọn C=10, gamma=scale; gamma 0,01 làm SVM sập. PCA 100 chiều giữ độ chính xác và dự đoán nhanh 8,7 lần.</aside>
+</section>

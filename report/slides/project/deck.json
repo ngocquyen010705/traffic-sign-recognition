@@ -1,0 +1,22 @@
+{
+  "v": 5,
+  "createdOnFiles": {"v": 1, "at": "2026-11-24T08:10:00Z"},
+  "lists": "css",
+  "format": {"v": 1, "shared": ["project/deck.css"]},
+  "title": "Bảo vệ đồ án: Nhận dạng biển báo giao thông",
+  "order": ["cover", "problem", "split", "preprocess", "filters", "features", "classic", "errors", "cnn", "tradeoff", "detect", "street", "findings", "conclusion", "thanks"],
+  "sections": {
+    "s1": {"description": "Mở đầu: đề tài và kết quả chính", "start": "cover"},
+    "s2": {"description": "Dữ liệu 15 lớp và cách chia theo track chống rò rỉ", "start": "problem"},
+    "s3": {"description": "Xử lý ảnh: màu, cân bằng sáng, lọc, miền tần số", "start": "preprocess"},
+    "s4": {"description": "Đặc trưng thủ công và học máy cổ điển", "start": "features"},
+    "s5": {"description": "CNN và bảng đánh đổi", "start": "cnn"},
+    "s6": {"description": "Pipeline phát hiện trên ảnh thật", "start": "detect"},
+    "s7": {"description": "Đối chiếu tài liệu, kết luận và hỏi đáp", "start": "findings"}
+  },
+  "faces": {
+    "be-vietnam-pro": {"family": "Be Vietnam Pro", "href": "https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Inter:wght@400;600&display=swap"},
+    "inter": {"family": "Inter", "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"}
+  },
+  "cover": "cover"
+}

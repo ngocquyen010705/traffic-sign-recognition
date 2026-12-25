@@ -1,0 +1,13 @@
+<section id="detect">
+<p class="eyebrow">PIPELINE PHÁT HIỆN</p>
+<h2>Nút thắt là khâu tìm vùng, không phải CNN</h2>
+<img class="fig" src="/_blob/7f01d88a33f3eaefe66a028ffee07deb" alt="Các bước: ảnh gốc, mask đỏ, mask xanh, ứng viên, kết quả CNN" style="width:1664px; height:340px">
+<div class="stats small" style="margin-top:40px">
+<div class="stat g" style="--i:0"><p class="num">92,5%</p><p class="lbl">Tìm được biển (IoU ≥ 0,5), trước chỉnh: 68,0%</p></div>
+<div class="stat b" style="--i:1"><p class="num">82,0%</p><p class="lbl">Đúng end-to-end trên ảnh GTSRB gốc</p></div>
+<div class="stat" style="--i:2"><p class="num">98,9%</p><p class="lbl">CNN khi được đưa đúng vùng chuẩn</p></div>
+</div>
+<p class="src">Mask HSV → hình thái học + nối mảnh → lọc hình học → CNN → ngưỡng 0,9 → NMS · 1.536 ảnh test · detect_gtsrb.csv</p>
+<div class="pg"></div>
+<aside>Tham số khâu tìm vùng chọn trên ảnh gốc của tập val, không theo test hay ảnh đường phố. Nới ngưỡng S/V và nối mảnh viền bị đứt đưa tỉ lệ tìm được biển từ 68,0% lên 92,5%. Lọc theo extent loại được khúc cột sơn đỏ trắng. Chạy khoảng 6 ms mỗi ảnh.</aside>
+</section>

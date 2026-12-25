@@ -1,0 +1,11 @@
+<section id="split" class="dark">
+<p class="eyebrow">CÁCH CHIA DỮ LIỆU</p>
+<h2>Chia ngẫu nhiên thổi phồng kết quả 25 điểm</h2>
+<div class="stats">
+<div class="stat g" style="--i:0"><p class="num">83,2%</p><p class="lbl">Chia ngẫu nhiên theo ảnh: rò rỉ</p></div>
+<div class="stat" style="--i:1"><p class="num">57,7%</p><p class="lbl">Chia theo track: con số thật</p></div>
+</div>
+<p class="lead" style="margin-top:64px">Một track = ~30 khung liên tiếp của cùng một tấm biển. Chia ngẫu nhiên đặt khung 12 vào train, khung 13 vào test. Đồ án chia theo track trong từng lớp; test 1.536 ảnh cố định từ đầu đến cuối, tham số chọn trên val.</p>
+<div class="pg"></div>
+<aside>Cùng mô hình k-NN trên pixel, chỉ đổi cách chia. Không dùng GroupShuffleSplit toàn cục vì lớp Tốc độ 20 chỉ có 7 track, chia toàn cục có thể để lớp đó không có ảnh test. Báo cáo thêm macro F1 vì các lớp không đều.</aside>
+</section>

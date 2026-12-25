@@ -1,0 +1,20 @@
+<section id="errors" class="alt">
+<p class="eyebrow">PHÂN TÍCH LỖI</p>
+<h2>9 trên 10 cặp lẫn nhiều nhất là biển tốc độ</h2>
+<div class="two">
+<img class="fig" src="/_blob/778df4e3a1795d2e748bdd35a815d4d2" alt="Confusion matrix của Random Forest trên HOG" style="width:760px; height:610px">
+<div class="col">
+<table class="tbl">
+<tr class="head"><th style="width:40%">Thật</th><th style="width:40%">Đoán</th><th style="width:20%">Số ảnh</th></tr>
+<tr><td>Tốc độ 50</td><td>Tốc độ 80</td><td>14</td></tr>
+<tr><td>Tốc độ 20</td><td>Tốc độ 30</td><td>12</td></tr>
+<tr><td>Tốc độ 20</td><td>Tốc độ 80</td><td>12</td></tr>
+<tr><td>Tốc độ 80</td><td>Tốc độ 50</td><td>10</td></tr>
+<tr><td>Tốc độ 30</td><td>Tốc độ 50</td><td>8</td></tr>
+</table>
+<p style="font-size:28px; color:#4A5568">Cùng hình tròn viền đỏ, chỉ khác 1–2 chữ số; ở 48 px với ảnh mờ hoặc tối, chữ số mất nét.</p>
+</div>
+</div>
+<div class="pg"></div>
+<aside>Đây đúng là lý do cố ý chọn 5 biển tốc độ khi lập tập con. Cặp duy nhất không phải biển tốc độ trong top 10 là Ưu tiên giao lộ kế bị nhầm thành Công trường (5 ảnh). Ảnh các ca sai có trong báo cáo, hình fig_errors.</aside>
+</section>

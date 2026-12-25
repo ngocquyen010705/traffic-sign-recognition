@@ -1,0 +1,16 @@
+<section id="findings">
+<p class="eyebrow">ĐỐI CHIẾU TÀI LIỆU</p>
+<h2>Kiểm chứng mọi khẳng định bằng thực nghiệm</h2>
+<table class="tbl">
+<tr class="head"><th style="width:42%">Tài liệu nói</th><th style="width:58%">Đo được</th></tr>
+<tr><td>Quên ifftshift: ảnh đảo 4 góc</td><td>Ra bàn cờ đổi dấu; |ảnh| vẫn đúng</td></tr>
+<tr><td>Đếm góc: ngưỡng 0,01 · R.max</td><td>Vẫn ra góc trên hình tròn hoàn hảo</td></tr>
+<tr><td>SVM không chuẩn hóa học ngẫu nhiên</td><td>Chỉ khi các khối khác thang đo (29,9%)</td></tr>
+<tr><td>SignNet có 1.323.183 tham số</td><td>1.323.823, thiếu 640 tham số BatchNorm</td></tr>
+<tr><td>Gauss vô dụng với muối tiêu</td><td>Gauss vẫn +6–8 dB; bilateral mới vô dụng</td></tr>
+<tr><td>K-means chỉ gom theo màu, độ sáng</td><td>Trên HOG: ARI 0,52 so với 0,06 trên màu</td></tr>
+</table>
+<p class="src">Nguồn: results/tables/*.csv và tests/</p>
+<div class="pg"></div>
+<aside>Không phải để bắt lỗi tài liệu, mà để chứng minh mọi kết luận trong báo cáo đều có số đo. Mỗi dòng có một test pytest hoặc một file CSV tương ứng. Toàn dự án có hơn 100 test.</aside>
+</section>

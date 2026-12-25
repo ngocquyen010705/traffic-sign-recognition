@@ -1,0 +1,15 @@
+<section id="tradeoff" class="alt">
+<p class="eyebrow">ĐÁNH ĐỔI</p>
+<h2>CNN chính xác hơn mà không chậm hơn</h2>
+<table class="tbl" style="font-size:30px">
+<tr class="head"><th style="width:28%">Mô hình</th><th style="width:16%">Accuracy</th><th style="width:18%">Kích thước</th><th style="width:20%">ms / ảnh*</th><th style="width:18%">Huấn luyện</th></tr>
+<tr><td>HOG + SVM-RBF</td><td>94,5%</td><td>16,3 MB</td><td>2,35</td><td>1,2 s</td></tr>
+<tr><td>HOG + MLP 256</td><td>94,7%</td><td>3,6 MB</td><td>1,58</td><td>4,0 s</td></tr>
+<tr class="hl"><td>CNN, đầu FC</td><td>98,9%</td><td>5,1 MB</td><td>1,91</td><td>316 s</td></tr>
+<tr><td>CNN, đầu GAP</td><td>97,7%</td><td>0,56 MB</td><td>1,77</td><td>362 s</td></tr>
+</table>
+<p class="lead" style="margin-top:48px">SVM phải lưu 2.302 vector hỗ trợ nên là mô hình lớn nhất. CNN trả giá ở thời gian huấn luyện: vài phút trên CPU so với một giây.</p>
+<p class="src">* Suy luận từng ảnh trên CPU, đã gồm thời gian trích HOG · tradeoff.csv</p>
+<div class="pg"></div>
+<aside>Nếu cần mô hình nhỏ nhất cho thiết bị nhúng: CNN GAP, 0,56 MB, chỉ kém FC 1,2 điểm. Nếu cần huấn luyện lại thường xuyên mà không có GPU: HOG + SVM.</aside>
+</section>
