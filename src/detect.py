@@ -63,10 +63,11 @@ def consistent(d: dict, cfg: dict) -> bool:
     return (d["class_id"] in BLUE_IDS) == (d["color"] == "blue")
 
 
-def color_masks(rgb: np.ndarray, cfg: dict) -> dict:
+def color_masks(rgb: np.ndarray, cfg: dict, hsv: np.ndarray | None = None) -> dict:
     """Như b2_color.red_mask / blue_mask nhưng ngưỡng S, V lấy từ cfg (mặc định = b2)."""
-    hsv = cv2.cvtColor(rgb, cv2.COLOR_RGB2HSV)
+    hsv = cv2.cvtColor(rgb, cv2.COLOR_RGB2HSV) if hsv is None else hsv
     if cfg["equalize_v"]:
+        hsv = hsv.copy()
         hsv[..., 2] = cv2.equalizeHist(hsv[..., 2])
     s, v, bs, bv = cfg["s_min"], cfg["v_min"], cfg["bs_min"], cfg["bv_min"]
     red = cv2.bitwise_or(cv2.inRange(hsv, (0, s, v), (10, 255, 255)), cv2.inRange(hsv, (170, s, v), (179, 255, 255)))
@@ -116,13 +117,14 @@ def shape_stats(contour) -> dict:
 
 
 # ===================================================================== bước 1–3: ứng viên
-def candidates(rgb: np.ndarray, cfg: dict = CFG) -> tuple[list[dict], dict]:
+def candidates(rgb: np.ndarray, cfg: dict = CFG, hsv: np.ndarray | None = None) -> tuple[list[dict], dict]:
+    """hsv: ảnh HSV tính sẵn (video quét nhiều lượt ngưỡng trên cùng một khung)."""
     H, W = rgb.shape[:2]
     k = (cfg.get("kernel") or max(cfg["k_min"], min(H, W) // 150)) | 1    # 3 cho ảnh ~340–645 px; "kernel" ép cố định
     se = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k))
     min_area = max(cfg["min_area_px"], cfg["min_area_frac"] * H * W)
     out, masks, rejected = [], {}, {"area": 0, "side": 0, "aspect": 0, "extent": 0}
-    for color, m in color_masks(rgb, cfg).items():
+    for color, m in color_masks(rgb, cfg, hsv).items():
         if k > 1:
             m = cv2.morphologyEx(cv2.morphologyEx(m, cv2.MORPH_OPEN, se), cv2.MORPH_CLOSE, se, iterations=2)
         masks[color] = m
@@ -157,7 +159,8 @@ def candidates(rgb: np.ndarray, cfg: dict = CFG) -> tuple[list[dict], dict]:
 # ===================================================================== bước 4: phân loại
 OPEN_MODEL = MODEL_DIR / "cnn_fc_open16_best.pt"
 OPEN16 = {"open16": OPEN_MODEL, "video": MODEL_DIR / "cnn_video16_best.pt",
-          "video_lan1": MODEL_DIR / "cnn_video16_lan1.pt"}          # các mô hình 15 lớp + 'khác'
+          "video_lan1": MODEL_DIR / "cnn_video16_lan1.pt",
+          "video_lan2": MODEL_DIR / "cnn_video16_lan2.pt"}          # các mô hình 15 lớp + 'khác'
 
 
 class Classifier:
@@ -190,6 +193,24 @@ class Classifier:
             return np.zeros((0, self.n_cls), np.float32)
         x = torch.from_numpy(np.stack([resize_to(c, 48) for c in crops])).permute(0, 3, 1, 2).float() / 255
         return torch.softmax(self.net((x - self.mean) / self.std), 1).numpy()
+
+
+class Ensemble:
+    """Trung bình xác suất của nhiều mô hình 16 lớp."""
+
+    def __init__(self, variants: list[str]):
+        bad = [v for v in variants if v not in OPEN16]
+        if bad:
+            raise ValueError(f"Chỉ kết hợp được mô hình 16 lớp, không hợp lệ: {bad}")
+        self.nets, self.n_cls = [Classifier(v) for v in variants], 16
+
+    def __call__(self, crops: list[np.ndarray]) -> np.ndarray:
+        crops = [resize_to(c, 48) for c in crops]
+        return np.mean([n(crops) for n in self.nets], axis=0)
+
+
+def make_classifier(model: str | list[str]):
+    return Ensemble(model) if isinstance(model, list) else Classifier(model)
 
 
 def detect(rgb: np.ndarray, clf: Classifier, cfg: dict = CFG) -> tuple[list[dict], dict]:

@@ -1,0 +1,3 @@
+﻿track_id,class_id,class_name,score,first_frame,last_frame,start_s,end_s,n_hits,max_size_px,evidence
+1599,18,Nguy hiem khac,0.9552,914,1018,18.28,20.36,116,156,evidence/video_03_1599_class18_0018.3s.jpg
+2580,13,Nhuong duong,0.9352,1217,1403,24.34,28.06,181,52,evidence/video_03_2580_class13_0024.3s.jpg

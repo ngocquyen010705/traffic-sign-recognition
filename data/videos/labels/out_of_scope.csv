@@ -1,0 +1,21 @@
+﻿video,start_s,end_s,note
+video_01,10,12.6,Cấm vượt (LED) ở cửa hầm
+video_01,63,71,Đường hẹp bên phải
+video_01,103,109,Cấm đỗ xe
+video_01,116,117,Sang đường (vuông xanh)
+video_01,24,61,Số 30 sơn trên mặt đường
+video_01,120,122,Trẻ em (sơn trên đường)
+video_01,144,151,Hết hạn chế 30
+video_01,160,165.8,Trẻ em trên nền vàng
+video_01,164,166.1,Biển tròn xanh lốp xích tuyết
+video_02,27,37,Tốc độ 60
+video_02,42,45.5,Người đi bộ (tam giác)
+video_02,45,55.6,Tốc độ 60
+video_02,50,53.8,Sang đường (vuông xanh)
+video_02,68,69.5,Cấm dừng/đỗ
+video_02,81,88,Tốc độ 60
+video_02,90,90.6,Cấm dừng
+video_02,105,107.8,"Cấm xe tải 7,5 t"
+video_02,130,130.6,Cấm (viền đỏ) trong bãi xe
+video_02,131,142,Mũi tên trái/hướng bắt buộc trên tường hầm xe
+video_03,30,36,Vạch chỉ hướng cong đỏ–trắng

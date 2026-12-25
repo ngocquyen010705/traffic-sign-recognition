@@ -1,0 +1,9 @@
+video,config,frames,ms,fps,torch_threads,python
+video_02,baseline,150,27.0,37.1,12,3.12.8
+video_02,thu_lan1,150,24.9,40.2,12,3.12.8
+video_02,thu_lan2,150,45.3,22.1,12,3.12.8
+video_02,config,150,70.6,14.2,12,3.12.8
+video_03,baseline,150,28.7,34.8,12,3.12.8
+video_03,thu_lan1,150,24.9,40.2,12,3.12.8
+video_03,thu_lan2,150,44.3,22.6,12,3.12.8
+video_03,config,150,65.0,15.4,12,3.12.8

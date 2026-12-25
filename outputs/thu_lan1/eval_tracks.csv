@@ -1,0 +1,15 @@
+﻿track_id,class_id,class_name,start_s,end_s,n,score,gt,ket_qua,video
+1,4,Toc do 70,0.08,6.72,167,0.9926,V1-01,đúng,video_01
+26,13,Nhuong duong,0.4,0.44,2,0.9891,V1-03,đúng,video_01
+48,14,STOP,1.16,9.0,172,0.9884,V1-04,đúng,video_01
+301,1,Toc do 30,7.36,7.44,3,0.9724,V1-05,đúng,video_01
+318,1,Toc do 30,8.6,9.48,23,0.9421,V1-05,trùng,video_01
+428,4,Toc do 70,10.04,10.24,4,0.9521,V1-06,đúng,video_01
+2227,4,Toc do 70,19.24,20.16,24,0.9499,V1-07,đúng,video_01
+7425,13,Nhuong duong,131.12,133.16,52,1.0,V1-08,đúng,video_01
+4399,35,Chi di thang,99.24,101.52,58,0.9738,,sai,video_02
+455,18,Nguy hiem khac,18.04,20.34,110,0.9982,V3-01,đúng,video_03
+897,13,Nhuong duong,24.02,27.58,61,0.9939,V3-02,đúng,video_03
+1375,25,Cong truong,34.6,34.62,2,0.9571,,sai,video_03
+1386,25,Cong truong,34.74,34.76,2,0.9888,,sai,video_03
+1403,25,Cong truong,35.02,35.88,19,0.9894,,sai,video_03

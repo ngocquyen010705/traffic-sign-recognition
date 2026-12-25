@@ -1,0 +1,6 @@
+﻿track_id,class_id,class_name,score,first_frame,last_frame,start_s,end_s,n_hits,max_size_px,evidence
+455,18,Nguy hiem khac,0.9634,902,1017,18.04,20.34,114,156,evidence/video_03_0455_class18_0018.0s.jpg
+897,13,Nhuong duong,0.9203,1201,1379,24.02,27.58,171,52,evidence/video_03_0897_class13_0024.0s.jpg
+1375,25,Cong truong,0.9358,1730,1731,34.6,34.62,4,50,evidence/video_03_1375_class25_0034.6s.jpg
+1386,25,Cong truong,0.9888,1737,1738,34.74,34.76,4,66,evidence/video_03_1386_class25_0034.7s.jpg
+1403,25,Cong truong,0.9641,1751,1794,35.02,35.88,21,86,evidence/video_03_1403_class25_0035.0s.jpg

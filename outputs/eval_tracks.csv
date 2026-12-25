@@ -1,0 +1,21 @@
+﻿track_id,class_id,class_name,start_s,end_s,n,score,gt,ket_qua,video
+1,4,Toc do 70,0.28,6.72,162,0.9555,V1-01,đúng,video_01
+26,13,Nhuong duong,0.36,1.04,18,0.7172,,sai,video_01
+82,13,Nhuong duong,1.76,4.8,75,0.8225,V1-02,đúng,video_01
+108,14,STOP,1.96,9.0,177,0.943,V1-04,đúng,video_01
+720,1,Toc do 30,7.24,9.48,57,0.931,V1-05,đúng,video_01
+1221,4,Toc do 70,10.32,12.6,36,0.8704,V1-06,đúng,video_01
+4437,4,Toc do 70,19.08,20.28,31,0.8051,V1-07,đúng,video_01
+16123,13,Nhuong duong,131.72,133.16,37,0.8152,V1-08,đúng,video_01
+17084,13,Nhuong duong,144.36,144.72,10,0.7538,,sai,video_01
+19881,38,Di ben phai,165.12,166.12,26,0.6586,V1-09,đúng,video_01
+2265,38,Di ben phai,22.72,22.88,5,0.6804,,sai,video_02
+2590,13,Nhuong duong,26.6,27.52,20,0.968,V2-01,đúng,video_02
+4091,38,Di ben phai,44.88,44.96,3,0.6394,V2-02,đúng,video_02
+4417,38,Di ben phai,52.56,53.08,13,0.6302,V2-02,trùng,video_02
+4434,38,Di ben phai,49.36,49.68,9,0.7142,V2-02,trùng,video_02
+4590,5,Toc do 80,54.88,55.16,8,0.6043,,sai,video_02
+5595,13,Nhuong duong,66.56,66.6,2,0.6314,,sai,video_02
+9498,35,Chi di thang,98.72,101.52,71,0.9739,,sai,video_02
+1599,18,Nguy hiem khac,18.28,20.36,101,0.9963,V3-01,đúng,video_03
+2580,13,Nhuong duong,24.34,28.06,166,0.94,V3-02,đúng,video_03

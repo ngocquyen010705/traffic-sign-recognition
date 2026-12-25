@@ -1,0 +1,75 @@
+﻿track_id,class_id,class_name,start_s,end_s,n,score,gt,ket_qua,video
+1,4,Toc do 70,4.68,6.72,52,0.5746,V1-01,đúng,video_01
+22,13,Nhuong duong,0.44,1.04,16,0.8081,,sai,video_01
+72,14,STOP,0.88,9.0,193,0.9377,V1-04,đúng,video_01
+82,13,Nhuong duong,1.32,4.8,86,0.8622,V1-02,đúng,video_01
+709,1,Toc do 30,7.4,9.48,53,0.9368,V1-05,đúng,video_01
+1212,4,Toc do 70,10.48,11.44,19,0.7542,V1-06,đúng,video_01
+1614,4,Toc do 70,12.36,12.6,7,0.7282,V1-06,trùng,video_01
+4412,4,Toc do 70,19.4,19.88,13,0.5123,V1-07,đúng,video_01
+13771,38,Di ben phai,105.52,106.2,17,0.6213,,sai,video_01
+13981,18,Nguy hiem khac,107.6,107.64,2,0.5676,,sai,video_01
+14020,38,Di ben phai,107.84,108.88,27,0.8915,,sai,video_01
+14842,1,Toc do 30,116.4,116.44,2,0.7267,,sai,video_01
+14946,18,Nguy hiem khac,120.8,126.28,114,0.681,,sai,video_01
+14958,1,Toc do 30,117.88,118.16,6,0.6595,,sai,video_01
+15242,18,Nguy hiem khac,120.04,124.24,103,0.8799,,sai,video_01
+16093,13,Nhuong duong,131.36,133.16,46,0.8392,V1-08,đúng,video_01
+17043,13,Nhuong duong,144.52,145.2,18,0.9966,,sai,video_01
+19709,11,Uu tien giao lo ke,160.08,161.6,34,0.9423,,sai,video_01
+20159,38,Di ben phai,165.84,165.84,1,0.5301,V1-09,đúng,video_01
+1983,18,Nguy hiem khac,17.32,17.52,6,0.5674,,sai,video_02
+2458,13,Nhuong duong,25.4,27.52,49,0.8936,V2-01,đúng,video_02
+2786,33,Re phai phia truoc,30.4,31.56,23,0.5577,,sai,video_02
+2970,5,Toc do 80,34.44,36.64,56,0.5857,,sai,video_02
+3026,13,Nhuong duong,34.32,34.52,6,0.5227,,sai,video_02
+3438,18,Nguy hiem khac,37.92,38.24,9,0.6042,,sai,video_02
+3779,14,STOP,43.08,44.4,30,0.6463,,sai,video_02
+4033,14,STOP,44.6,45.72,29,0.8438,,sai,video_02
+4092,38,Di ben phai,44.84,48.84,78,0.7085,V2-02,đúng,video_02
+4182,13,Nhuong duong,46.04,47.92,47,0.7371,,sai,video_02
+4434,38,Di ben phai,49.48,49.72,7,0.7161,V2-02,trùng,video_02
+4505,38,Di ben phai,50.32,51.16,19,0.6905,V2-02,trùng,video_02
+4508,38,Di ben phai,51.8,53.08,32,0.7177,V2-02,trùng,video_02
+4551,14,STOP,52.92,54.36,37,0.6156,,sai,video_02
+4592,5,Toc do 80,52.16,55.24,78,0.77,,sai,video_02
+4721,1,Toc do 30,54.0,54.64,11,0.6491,,sai,video_02
+4744,5,Toc do 80,55.4,55.68,8,0.7388,,sai,video_02
+5164,13,Nhuong duong,62.6,64.12,21,0.5632,,sai,video_02
+5423,18,Nguy hiem khac,66.12,66.12,1,0.5015,,sai,video_02
+5561,1,Toc do 30,66.36,66.68,9,0.7095,,sai,video_02
+5589,18,Nguy hiem khac,66.68,66.8,4,0.5589,,sai,video_02
+5594,1,Toc do 30,66.6,66.64,2,0.5579,,sai,video_02
+5615,13,Nhuong duong,66.68,66.68,1,0.5877,,sai,video_02
+5705,13,Nhuong duong,68.36,68.92,15,0.6313,,sai,video_02
+5910,13,Nhuong duong,72.4,72.4,1,0.5142,,sai,video_02
+5998,1,Toc do 30,73.4,73.48,2,0.5323,,sai,video_02
+6060,1,Toc do 30,74.8,75.12,9,0.6482,,sai,video_02
+6071,1,Toc do 30,74.8,75.24,12,0.6991,,sai,video_02
+6184,18,Nguy hiem khac,76.72,76.8,3,0.5317,,sai,video_02
+6415,13,Nhuong duong,80.72,82.56,47,0.6829,,sai,video_02
+8339,33,Re phai phia truoc,92.92,92.92,1,0.6216,,sai,video_02
+8367,33,Re phai phia truoc,92.76,92.88,4,0.5631,,sai,video_02
+8455,33,Re phai phia truoc,93.36,94.04,18,0.9787,,sai,video_02
+8501,33,Re phai phia truoc,93.36,93.8,12,0.9265,,sai,video_02
+8635,33,Re phai phia truoc,94.52,97.08,56,0.8884,,sai,video_02
+8650,33,Re phai phia truoc,94.28,94.6,4,0.7234,,sai,video_02
+8651,33,Re phai phia truoc,94.36,94.44,3,0.5954,,sai,video_02
+8658,33,Re phai phia truoc,94.76,98.88,90,0.7866,,sai,video_02
+8947,18,Nguy hiem khac,97.6,98.24,17,0.5669,,sai,video_02
+9072,33,Re phai phia truoc,96.16,96.32,5,0.8077,,sai,video_02
+9123,33,Re phai phia truoc,96.36,96.44,3,0.5674,,sai,video_02
+9492,35,Chi di thang,98.88,101.52,67,0.9504,,sai,video_02
+9505,25,Cong truong,99.56,102.04,38,0.6256,V2-04,đúng,video_02
+9525,18,Nguy hiem khac,99.04,99.92,23,0.5965,,sai,video_02
+9578,33,Re phai phia truoc,99.88,99.88,1,0.8353,,sai,video_02
+9718,18,Nguy hiem khac,101.08,101.64,12,0.5871,,sai,video_02
+10998,2,Toc do 50,105.56,107.88,59,0.7616,,sai,video_02
+11939,13,Nhuong duong,110.2,110.32,4,0.5964,,sai,video_02
+13575,14,STOP,131.24,131.6,10,0.6586,,sai,video_02
+15581,13,Nhuong duong,138.96,139.32,9,0.6066,,sai,video_02
+1340,13,Nhuong duong,16.94,17.66,34,0.7246,,sai,video_03
+1597,18,Nguy hiem khac,18.5,20.36,93,0.988,V3-01,đúng,video_03
+2573,13,Nhuong duong,24.58,28.06,158,0.9844,V3-02,đúng,video_03
+5259,14,STOP,50.4,52.86,124,0.6804,,sai,video_03
+5520,1,Toc do 30,54.94,55.42,25,0.568,,sai,video_03

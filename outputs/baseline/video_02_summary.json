@@ -1,0 +1,11 @@
+{
+  "video": "video_02.mp4",
+  "width": 1280,
+  "height": 720,
+  "fps_video": 25.0,
+  "frames": 3835,
+  "algo_ms_per_frame": 63.26,
+  "algo_fps": 15.81,
+  "wall_fps_ca_doc_ghi": 15.02,
+  "n_events": 780
+}

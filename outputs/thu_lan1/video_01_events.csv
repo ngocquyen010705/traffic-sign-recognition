@@ -1,0 +1,9 @@
+﻿track_id,class_id,class_name,score,first_frame,last_frame,start_s,end_s,n_hits,max_size_px,evidence
+1,4,Toc do 70,0.9466,2,168,0.08,6.72,169,112,evidence/video_01_0001_class04_0000.1s.jpg
+26,13,Nhuong duong,0.987,10,11,0.4,0.44,4,28,evidence/video_01_0026_class13_0000.4s.jpg
+48,14,STOP,0.9523,29,225,1.16,9.0,194,36,evidence/video_01_0048_class14_0001.2s.jpg
+301,1,Toc do 30,0.9626,184,186,7.36,7.44,5,28,evidence/video_01_0301_class01_0007.4s.jpg
+318,1,Toc do 30,0.9421,215,237,8.6,9.48,47,42,evidence/video_01_0318_class01_0008.6s.jpg
+428,4,Toc do 70,0.9426,251,256,10.04,10.24,6,32,evidence/video_01_0428_class04_0010.0s.jpg
+2227,4,Toc do 70,0.9499,481,504,19.24,20.16,35,84,evidence/video_01_2227_class04_0019.2s.jpg
+7425,13,Nhuong duong,1.0,3278,3329,131.12,133.16,54,137,evidence/video_01_7425_class13_0131.1s.jpg

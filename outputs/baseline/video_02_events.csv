@@ -1,0 +1,781 @@
+﻿track_id,class_id,class_name,score,first_frame,last_frame,start_s,end_s,n_hits,max_size_px,evidence
+1,35,Chi di thang,1.0,6,37,0.24,1.48,26,207,evidence/video_02_0001_class35_0000.2s.jpg
+2,25,Cong truong,0.9531,20,20,0.8,0.8,1,56,evidence/video_02_0002_class25_0000.8s.jpg
+3,13,Nhuong duong,0.9793,22,22,0.88,0.88,1,64,evidence/video_02_0003_class13_0000.9s.jpg
+4,38,Di ben phai,0.9302,24,31,0.96,1.24,5,83,evidence/video_02_0004_class38_0001.0s.jpg
+5,13,Nhuong duong,0.9629,32,40,1.28,1.6,5,98,evidence/video_02_0005_class13_0001.3s.jpg
+6,13,Nhuong duong,0.9869,34,34,1.36,1.36,1,69,evidence/video_02_0006_class13_0001.4s.jpg
+7,38,Di ben phai,0.9214,34,34,1.36,1.36,1,95,evidence/video_02_0007_class38_0001.4s.jpg
+8,13,Nhuong duong,0.9238,40,41,1.6,1.64,2,74,evidence/video_02_0008_class13_0001.6s.jpg
+9,25,Cong truong,0.9165,41,41,1.64,1.64,1,156,evidence/video_02_0009_class25_0001.6s.jpg
+10,35,Chi di thang,0.9549,48,75,1.92,3.0,14,72,evidence/video_02_0010_class35_0001.9s.jpg
+11,25,Cong truong,0.9183,52,59,2.08,2.36,7,60,evidence/video_02_0011_class25_0002.1s.jpg
+12,25,Cong truong,0.9856,52,71,2.08,2.84,11,119,evidence/video_02_0012_class25_0002.1s.jpg
+13,38,Di ben phai,0.9889,57,57,2.28,2.28,1,56,evidence/video_02_0013_class38_0002.3s.jpg
+14,38,Di ben phai,0.9098,64,72,2.56,2.88,7,179,evidence/video_02_0014_class38_0002.6s.jpg
+15,38,Di ben phai,0.9057,68,101,2.72,4.04,19,92,evidence/video_02_0015_class38_0002.7s.jpg
+16,25,Cong truong,0.9804,69,71,2.76,2.84,2,58,evidence/video_02_0016_class25_0002.8s.jpg
+17,13,Nhuong duong,0.9813,71,71,2.84,2.84,1,80,evidence/video_02_0017_class13_0002.8s.jpg
+18,17,Cam di nguoc chieu,0.986,72,79,2.88,3.16,8,47,evidence/video_02_0018_class17_0002.9s.jpg
+19,35,Chi di thang,0.9787,73,73,2.92,2.92,1,40,evidence/video_02_0019_class35_0002.9s.jpg
+20,13,Nhuong duong,0.9633,74,76,2.96,3.04,3,144,evidence/video_02_0020_class13_0003.0s.jpg
+21,5,Toc do 80,0.935,82,104,3.28,4.16,7,598,evidence/video_02_0021_class05_0003.3s.jpg
+22,17,Cam di nguoc chieu,0.9035,84,86,3.36,3.44,3,65,evidence/video_02_0022_class17_0003.4s.jpg
+23,31,Thu hoang,0.9254,90,90,3.6,3.6,1,67,evidence/video_02_0023_class31_0003.6s.jpg
+24,38,Di ben phai,0.9788,107,123,4.28,4.92,8,256,evidence/video_02_0024_class38_0004.3s.jpg
+25,1,Toc do 30,0.9768,114,128,4.56,5.12,6,68,evidence/video_02_0025_class01_0004.6s.jpg
+26,35,Chi di thang,0.9791,132,141,5.28,5.64,5,628,evidence/video_02_0026_class35_0005.3s.jpg
+27,38,Di ben phai,0.9716,138,139,5.52,5.56,2,61,evidence/video_02_0027_class38_0005.5s.jpg
+28,17,Cam di nguoc chieu,0.9849,149,159,5.96,6.36,11,78,evidence/video_02_0028_class17_0006.0s.jpg
+29,17,Cam di nguoc chieu,0.9763,150,153,6.0,6.12,4,70,evidence/video_02_0029_class17_0006.0s.jpg
+30,38,Di ben phai,0.9939,155,185,6.2,7.4,31,572,evidence/video_02_0030_class38_0006.2s.jpg
+31,25,Cong truong,0.9555,170,170,6.8,6.8,1,56,evidence/video_02_0031_class25_0006.8s.jpg
+32,13,Nhuong duong,0.9196,170,181,6.8,7.24,12,99,evidence/video_02_0032_class13_0006.8s.jpg
+33,38,Di ben phai,0.9412,174,177,6.96,7.08,4,63,evidence/video_02_0033_class38_0007.0s.jpg
+34,25,Cong truong,0.9466,180,191,7.2,7.64,7,101,evidence/video_02_0034_class25_0007.2s.jpg
+35,38,Di ben phai,0.9708,187,189,7.48,7.56,3,61,evidence/video_02_0035_class38_0007.5s.jpg
+36,38,Di ben phai,0.979,191,192,7.64,7.68,2,70,evidence/video_02_0036_class38_0007.6s.jpg
+37,38,Di ben phai,1.0,192,206,7.68,8.24,11,288,evidence/video_02_0037_class38_0007.7s.jpg
+38,38,Di ben phai,0.9682,194,198,7.76,7.92,3,218,evidence/video_02_0038_class38_0007.8s.jpg
+39,25,Cong truong,0.9578,202,210,8.08,8.4,6,131,evidence/video_02_0039_class25_0008.1s.jpg
+40,38,Di ben phai,0.9028,203,205,8.12,8.2,3,112,evidence/video_02_0040_class38_0008.1s.jpg
+41,38,Di ben phai,0.9974,208,209,8.32,8.36,2,66,evidence/video_02_0041_class38_0008.3s.jpg
+42,13,Nhuong duong,0.9993,212,213,8.48,8.52,2,80,evidence/video_02_0042_class13_0008.5s.jpg
+43,35,Chi di thang,0.9982,218,226,8.72,9.04,8,192,evidence/video_02_0043_class35_0008.7s.jpg
+44,38,Di ben phai,0.9999,221,223,8.84,8.92,3,99,evidence/video_02_0044_class38_0008.8s.jpg
+45,38,Di ben phai,0.9984,221,222,8.84,8.88,2,58,evidence/video_02_0045_class38_0008.8s.jpg
+46,33,Re phai phia truoc,0.9816,221,222,8.84,8.88,2,250,evidence/video_02_0046_class33_0008.8s.jpg
+47,38,Di ben phai,0.9993,223,223,8.92,8.92,1,91,evidence/video_02_0047_class38_0008.9s.jpg
+48,38,Di ben phai,0.9929,223,223,8.92,8.92,1,136,evidence/video_02_0048_class38_0008.9s.jpg
+49,38,Di ben phai,1.0,227,227,9.08,9.08,1,56,evidence/video_02_0049_class38_0009.1s.jpg
+50,38,Di ben phai,0.9984,242,247,9.68,9.88,6,82,evidence/video_02_0050_class38_0009.7s.jpg
+51,35,Chi di thang,0.9991,246,246,9.84,9.84,1,78,evidence/video_02_0051_class35_0009.8s.jpg
+52,35,Chi di thang,0.9944,251,251,10.04,10.04,1,188,evidence/video_02_0052_class35_0010.0s.jpg
+53,38,Di ben phai,0.999,253,253,10.12,10.12,1,84,evidence/video_02_0053_class38_0010.1s.jpg
+54,17,Cam di nguoc chieu,0.9997,258,258,10.32,10.32,1,58,evidence/video_02_0054_class17_0010.3s.jpg
+55,33,Re phai phia truoc,0.9705,269,271,10.76,10.84,2,72,evidence/video_02_0055_class33_0010.8s.jpg
+56,33,Re phai phia truoc,0.9814,272,275,10.88,11.0,3,88,evidence/video_02_0056_class33_0010.9s.jpg
+57,38,Di ben phai,0.9883,275,277,11.0,11.08,3,64,evidence/video_02_0057_class38_0011.0s.jpg
+58,33,Re phai phia truoc,0.9751,278,278,11.12,11.12,1,52,evidence/video_02_0058_class33_0011.1s.jpg
+59,1,Toc do 30,0.9099,278,278,11.12,11.12,1,55,evidence/video_02_0059_class01_0011.1s.jpg
+60,33,Re phai phia truoc,0.957,280,294,11.2,11.76,12,127,evidence/video_02_0060_class33_0011.2s.jpg
+61,33,Re phai phia truoc,0.9579,280,283,11.2,11.32,3,67,evidence/video_02_0061_class33_0011.2s.jpg
+62,13,Nhuong duong,0.9997,281,295,11.24,11.8,12,286,evidence/video_02_0062_class13_0011.2s.jpg
+63,17,Cam di nguoc chieu,0.9988,285,291,11.4,11.64,6,230,evidence/video_02_0063_class17_0011.4s.jpg
+64,38,Di ben phai,0.9994,288,288,11.52,11.52,1,66,evidence/video_02_0064_class38_0011.5s.jpg
+65,38,Di ben phai,0.9504,289,321,11.56,12.84,24,146,evidence/video_02_0065_class38_0011.6s.jpg
+66,17,Cam di nguoc chieu,0.9985,289,290,11.56,11.6,2,72,evidence/video_02_0066_class17_0011.6s.jpg
+67,33,Re phai phia truoc,0.9876,289,295,11.56,11.8,6,153,evidence/video_02_0067_class33_0011.6s.jpg
+68,38,Di ben phai,0.9996,292,292,11.68,11.68,1,48,evidence/video_02_0068_class38_0011.7s.jpg
+69,38,Di ben phai,0.9291,297,297,11.88,11.88,1,59,evidence/video_02_0069_class38_0011.9s.jpg
+70,38,Di ben phai,0.9236,298,299,11.92,11.96,2,56,evidence/video_02_0070_class38_0011.9s.jpg
+71,38,Di ben phai,0.9988,307,313,12.28,12.52,7,133,evidence/video_02_0071_class38_0012.3s.jpg
+72,38,Di ben phai,0.9659,309,310,12.36,12.4,2,188,evidence/video_02_0072_class38_0012.4s.jpg
+73,38,Di ben phai,0.9999,314,314,12.56,12.56,1,60,evidence/video_02_0073_class38_0012.6s.jpg
+74,13,Nhuong duong,0.917,319,327,12.76,13.08,4,503,evidence/video_02_0074_class13_0012.8s.jpg
+75,38,Di ben phai,0.9172,325,327,13.0,13.08,3,82,evidence/video_02_0075_class38_0013.0s.jpg
+76,33,Re phai phia truoc,0.991,328,328,13.12,13.12,1,116,evidence/video_02_0076_class33_0013.1s.jpg
+77,33,Re phai phia truoc,0.9816,329,331,13.16,13.24,2,84,evidence/video_02_0077_class33_0013.2s.jpg
+78,0,Toc do 20,0.9046,335,342,13.4,13.68,3,56,evidence/video_02_0078_class00_0013.4s.jpg
+79,38,Di ben phai,0.986,338,339,13.52,13.56,2,87,evidence/video_02_0079_class38_0013.5s.jpg
+80,38,Di ben phai,0.9721,338,356,13.52,14.24,10,272,evidence/video_02_0080_class38_0013.5s.jpg
+81,13,Nhuong duong,0.9948,339,352,13.56,14.08,9,708,evidence/video_02_0081_class13_0013.6s.jpg
+82,13,Nhuong duong,0.9499,343,355,13.72,14.2,6,210,evidence/video_02_0082_class13_0013.7s.jpg
+83,38,Di ben phai,0.9928,350,371,14.0,14.84,18,656,evidence/video_02_0083_class38_0014.0s.jpg
+84,38,Di ben phai,0.9924,351,364,14.04,14.56,5,66,evidence/video_02_0084_class38_0014.0s.jpg
+85,38,Di ben phai,0.9972,357,357,14.28,14.28,1,44,evidence/video_02_0085_class38_0014.3s.jpg
+86,38,Di ben phai,0.9962,358,359,14.32,14.36,2,65,evidence/video_02_0086_class38_0014.3s.jpg
+87,38,Di ben phai,0.9635,370,370,14.8,14.8,1,72,evidence/video_02_0087_class38_0014.8s.jpg
+88,38,Di ben phai,0.9728,376,376,15.04,15.04,1,68,evidence/video_02_0088_class38_0015.0s.jpg
+89,38,Di ben phai,0.9282,384,384,15.36,15.36,1,80,evidence/video_02_0089_class38_0015.4s.jpg
+90,38,Di ben phai,0.9327,385,385,15.4,15.4,1,63,evidence/video_02_0090_class38_0015.4s.jpg
+91,38,Di ben phai,0.9399,386,388,15.44,15.52,2,61,evidence/video_02_0091_class38_0015.4s.jpg
+92,38,Di ben phai,0.9277,415,416,16.6,16.64,2,138,evidence/video_02_0092_class38_0016.6s.jpg
+93,38,Di ben phai,0.9969,422,425,16.88,17.0,4,58,evidence/video_02_0093_class38_0016.9s.jpg
+94,38,Di ben phai,0.9537,422,427,16.88,17.08,6,62,evidence/video_02_0094_class38_0016.9s.jpg
+95,38,Di ben phai,0.9403,448,451,17.92,18.04,2,186,evidence/video_02_0095_class38_0017.9s.jpg
+96,38,Di ben phai,0.9964,449,455,17.96,18.2,2,163,evidence/video_02_0096_class38_0018.0s.jpg
+97,38,Di ben phai,0.9674,454,455,18.16,18.2,2,85,evidence/video_02_0097_class38_0018.2s.jpg
+98,38,Di ben phai,0.9967,459,459,18.36,18.36,1,62,evidence/video_02_0098_class38_0018.4s.jpg
+99,1,Toc do 30,0.9595,474,474,18.96,18.96,1,65,evidence/video_02_0099_class01_0019.0s.jpg
+100,38,Di ben phai,0.9169,490,508,19.6,20.32,7,74,evidence/video_02_0100_class38_0019.6s.jpg
+101,38,Di ben phai,0.9981,495,496,19.8,19.84,2,54,evidence/video_02_0101_class38_0019.8s.jpg
+102,38,Di ben phai,0.9154,502,504,20.08,20.16,2,139,evidence/video_02_0102_class38_0020.1s.jpg
+103,38,Di ben phai,0.9684,509,509,20.36,20.36,1,134,evidence/video_02_0103_class38_0020.4s.jpg
+104,13,Nhuong duong,0.9035,513,530,20.52,21.2,14,62,evidence/video_02_0104_class13_0020.5s.jpg
+105,38,Di ben phai,0.9893,523,523,20.92,20.92,1,76,evidence/video_02_0105_class38_0020.9s.jpg
+106,38,Di ben phai,0.9164,527,527,21.08,21.08,1,61,evidence/video_02_0106_class38_0021.1s.jpg
+107,33,Re phai phia truoc,0.9492,528,546,21.12,21.84,14,63,evidence/video_02_0107_class33_0021.1s.jpg
+108,38,Di ben phai,0.9993,548,561,21.92,22.44,14,80,evidence/video_02_0108_class38_0021.9s.jpg
+109,13,Nhuong duong,0.9129,551,554,22.04,22.16,2,54,evidence/video_02_0109_class13_0022.0s.jpg
+110,33,Re phai phia truoc,0.9916,552,552,22.08,22.08,1,90,evidence/video_02_0110_class33_0022.1s.jpg
+111,38,Di ben phai,0.9119,564,586,22.56,23.44,14,132,evidence/video_02_0111_class38_0022.6s.jpg
+112,35,Chi di thang,0.9834,566,570,22.64,22.8,5,72,evidence/video_02_0112_class35_0022.6s.jpg
+113,13,Nhuong duong,0.9272,571,574,22.84,22.96,3,40,evidence/video_02_0113_class13_0022.8s.jpg
+114,38,Di ben phai,0.9755,610,635,24.4,25.4,19,348,evidence/video_02_0114_class38_0024.4s.jpg
+115,17,Cam di nguoc chieu,0.9686,617,617,24.68,24.68,1,99,evidence/video_02_0115_class17_0024.7s.jpg
+116,13,Nhuong duong,0.9869,642,642,25.68,25.68,1,52,evidence/video_02_0116_class13_0025.7s.jpg
+117,38,Di ben phai,0.9216,646,653,25.84,26.12,4,74,evidence/video_02_0117_class38_0025.8s.jpg
+118,13,Nhuong duong,0.9999,650,658,26.0,26.32,9,92,evidence/video_02_0118_class13_0026.0s.jpg
+119,13,Nhuong duong,0.9635,651,652,26.04,26.08,2,63,evidence/video_02_0119_class13_0026.0s.jpg
+120,17,Cam di nguoc chieu,0.978,659,659,26.36,26.36,1,122,evidence/video_02_0120_class17_0026.4s.jpg
+121,33,Re phai phia truoc,0.9353,659,661,26.36,26.44,2,98,evidence/video_02_0121_class33_0026.4s.jpg
+122,13,Nhuong duong,0.9727,670,670,26.8,26.8,1,97,evidence/video_02_0122_class13_0026.8s.jpg
+123,33,Re phai phia truoc,0.9945,675,723,27.0,28.92,44,117,evidence/video_02_0123_class33_0027.0s.jpg
+124,38,Di ben phai,0.9658,684,684,27.36,27.36,1,56,evidence/video_02_0124_class38_0027.4s.jpg
+125,38,Di ben phai,0.9747,687,689,27.48,27.56,3,75,evidence/video_02_0125_class38_0027.5s.jpg
+126,38,Di ben phai,0.9339,689,691,27.56,27.64,3,108,evidence/video_02_0126_class38_0027.6s.jpg
+127,25,Cong truong,0.9018,690,697,27.6,27.88,3,83,evidence/video_02_0127_class25_0027.6s.jpg
+128,33,Re phai phia truoc,0.9354,699,699,27.96,27.96,1,65,evidence/video_02_0128_class33_0028.0s.jpg
+129,38,Di ben phai,0.9786,704,704,28.16,28.16,1,140,evidence/video_02_0129_class38_0028.2s.jpg
+130,38,Di ben phai,0.929,721,724,28.84,28.96,4,166,evidence/video_02_0130_class38_0028.8s.jpg
+131,13,Nhuong duong,0.9996,790,792,31.6,31.68,3,87,evidence/video_02_0131_class13_0031.6s.jpg
+132,13,Nhuong duong,0.9366,790,854,31.6,34.16,60,670,evidence/video_02_0132_class13_0031.6s.jpg
+133,13,Nhuong duong,0.9247,805,805,32.2,32.2,1,85,evidence/video_02_0133_class13_0032.2s.jpg
+134,13,Nhuong duong,0.9124,822,823,32.88,32.92,2,69,evidence/video_02_0134_class13_0032.9s.jpg
+135,38,Di ben phai,0.9112,838,854,33.52,34.16,8,75,evidence/video_02_0135_class38_0033.5s.jpg
+136,17,Cam di nguoc chieu,0.9779,851,898,34.04,35.92,43,100,evidence/video_02_0136_class17_0034.0s.jpg
+137,38,Di ben phai,0.9747,859,859,34.36,34.36,1,171,evidence/video_02_0137_class38_0034.4s.jpg
+138,13,Nhuong duong,0.9356,866,866,34.64,34.64,1,638,evidence/video_02_0138_class13_0034.6s.jpg
+139,38,Di ben phai,0.955,871,871,34.84,34.84,1,40,evidence/video_02_0139_class38_0034.8s.jpg
+140,13,Nhuong duong,0.9191,871,871,34.84,34.84,1,54,evidence/video_02_0140_class13_0034.8s.jpg
+141,38,Di ben phai,0.9156,872,917,34.88,36.68,24,66,evidence/video_02_0141_class38_0034.9s.jpg
+142,38,Di ben phai,0.973,878,878,35.12,35.12,1,63,evidence/video_02_0142_class38_0035.1s.jpg
+143,38,Di ben phai,0.9451,881,881,35.24,35.24,1,74,evidence/video_02_0143_class38_0035.2s.jpg
+144,17,Cam di nguoc chieu,0.9922,886,886,35.44,35.44,1,98,evidence/video_02_0144_class17_0035.4s.jpg
+145,25,Cong truong,0.955,887,905,35.48,36.2,15,126,evidence/video_02_0145_class25_0035.5s.jpg
+146,38,Di ben phai,0.9781,889,890,35.56,35.6,2,66,evidence/video_02_0146_class38_0035.6s.jpg
+147,35,Chi di thang,0.9687,893,893,35.72,35.72,1,49,evidence/video_02_0147_class35_0035.7s.jpg
+148,38,Di ben phai,0.9012,896,903,35.84,36.12,4,76,evidence/video_02_0148_class38_0035.8s.jpg
+149,38,Di ben phai,0.9793,897,897,35.88,35.88,1,75,evidence/video_02_0149_class38_0035.9s.jpg
+150,38,Di ben phai,0.997,911,920,36.44,36.8,8,139,evidence/video_02_0150_class38_0036.4s.jpg
+151,17,Cam di nguoc chieu,0.9413,913,923,36.52,36.92,5,110,evidence/video_02_0151_class17_0036.5s.jpg
+152,13,Nhuong duong,0.9346,915,915,36.6,36.6,1,70,evidence/video_02_0152_class13_0036.6s.jpg
+153,38,Di ben phai,0.9947,917,917,36.68,36.68,1,53,evidence/video_02_0153_class38_0036.7s.jpg
+154,38,Di ben phai,0.9853,927,927,37.08,37.08,1,65,evidence/video_02_0154_class38_0037.1s.jpg
+155,38,Di ben phai,0.9268,930,940,37.2,37.6,9,96,evidence/video_02_0155_class38_0037.2s.jpg
+156,38,Di ben phai,0.9332,948,948,37.92,37.92,1,60,evidence/video_02_0156_class38_0037.9s.jpg
+157,35,Chi di thang,0.9843,950,952,38.0,38.08,2,102,evidence/video_02_0157_class35_0038.0s.jpg
+158,38,Di ben phai,0.9411,962,966,38.48,38.64,5,62,evidence/video_02_0158_class38_0038.5s.jpg
+159,13,Nhuong duong,0.929,976,983,39.04,39.32,7,122,evidence/video_02_0159_class13_0039.0s.jpg
+160,38,Di ben phai,0.9923,979,1019,39.16,40.76,23,148,evidence/video_02_0160_class38_0039.2s.jpg
+161,38,Di ben phai,0.999,980,1086,39.2,43.44,101,132,evidence/video_02_0161_class38_0039.2s.jpg
+162,1,Toc do 30,0.9569,991,995,39.64,39.8,2,68,evidence/video_02_0162_class01_0039.6s.jpg
+163,13,Nhuong duong,0.9408,998,1007,39.92,40.28,6,121,evidence/video_02_0163_class13_0039.9s.jpg
+164,25,Cong truong,0.9841,1010,1014,40.4,40.56,4,80,evidence/video_02_0164_class25_0040.4s.jpg
+165,13,Nhuong duong,0.948,1023,1029,40.92,41.16,7,1090,evidence/video_02_0165_class13_0040.9s.jpg
+166,38,Di ben phai,0.9952,1029,1050,41.16,42.0,15,89,evidence/video_02_0166_class38_0041.2s.jpg
+167,35,Chi di thang,0.9585,1030,1032,41.2,41.28,3,268,evidence/video_02_0167_class35_0041.2s.jpg
+168,35,Chi di thang,0.9553,1043,1043,41.72,41.72,1,380,evidence/video_02_0168_class35_0041.7s.jpg
+169,38,Di ben phai,0.9532,1043,1046,41.72,41.84,2,72,evidence/video_02_0169_class38_0041.7s.jpg
+170,38,Di ben phai,0.9483,1044,1045,41.76,41.8,2,82,evidence/video_02_0170_class38_0041.8s.jpg
+171,13,Nhuong duong,0.9984,1051,1052,42.04,42.08,2,59,evidence/video_02_0171_class13_0042.0s.jpg
+172,13,Nhuong duong,0.9867,1052,1063,42.08,42.52,9,546,evidence/video_02_0172_class13_0042.1s.jpg
+173,13,Nhuong duong,0.9813,1058,1069,42.32,42.76,6,102,evidence/video_02_0173_class13_0042.3s.jpg
+174,38,Di ben phai,0.9028,1067,1071,42.68,42.84,2,94,evidence/video_02_0174_class38_0042.7s.jpg
+175,17,Cam di nguoc chieu,0.9814,1071,1075,42.84,43.0,5,82,evidence/video_02_0175_class17_0042.8s.jpg
+176,5,Toc do 80,0.9476,1076,1087,43.04,43.48,8,72,evidence/video_02_0176_class05_0043.0s.jpg
+177,38,Di ben phai,0.9208,1081,1081,43.24,43.24,1,60,evidence/video_02_0177_class38_0043.2s.jpg
+178,18,Nguy hiem khac,0.9144,1084,1106,43.36,44.24,8,80,evidence/video_02_0178_class18_0043.4s.jpg
+179,35,Chi di thang,0.9181,1099,1131,43.96,45.24,22,300,evidence/video_02_0179_class35_0044.0s.jpg
+180,38,Di ben phai,0.9759,1101,1106,44.04,44.24,2,102,evidence/video_02_0180_class38_0044.0s.jpg
+181,31,Thu hoang,0.9158,1106,1106,44.24,44.24,1,184,evidence/video_02_0181_class31_0044.2s.jpg
+182,18,Nguy hiem khac,0.994,1116,1124,44.64,44.96,4,127,evidence/video_02_0182_class18_0044.6s.jpg
+183,17,Cam di nguoc chieu,0.9565,1124,1135,44.96,45.4,9,121,evidence/video_02_0183_class17_0045.0s.jpg
+184,31,Thu hoang,0.9909,1128,1128,45.12,45.12,1,49,evidence/video_02_0184_class31_0045.1s.jpg
+185,38,Di ben phai,0.9384,1128,1136,45.12,45.44,6,58,evidence/video_02_0185_class38_0045.1s.jpg
+186,35,Chi di thang,0.9999,1141,1141,45.64,45.64,1,45,evidence/video_02_0186_class35_0045.6s.jpg
+187,13,Nhuong duong,0.9982,1141,1148,45.64,45.92,8,284,evidence/video_02_0187_class13_0045.6s.jpg
+188,13,Nhuong duong,0.9099,1145,1162,45.8,46.48,18,133,evidence/video_02_0188_class13_0045.8s.jpg
+189,13,Nhuong duong,0.9246,1145,1157,45.8,46.28,13,54,evidence/video_02_0189_class13_0045.8s.jpg
+190,38,Di ben phai,0.9377,1148,1156,45.92,46.24,5,96,evidence/video_02_0190_class38_0045.9s.jpg
+191,13,Nhuong duong,0.9942,1153,1154,46.12,46.16,2,68,evidence/video_02_0191_class13_0046.1s.jpg
+192,38,Di ben phai,0.9998,1158,1165,46.32,46.6,7,96,evidence/video_02_0192_class38_0046.3s.jpg
+193,38,Di ben phai,0.9336,1189,1192,47.56,47.68,4,334,evidence/video_02_0193_class38_0047.6s.jpg
+194,38,Di ben phai,0.9287,1191,1196,47.64,47.84,5,78,evidence/video_02_0194_class38_0047.6s.jpg
+195,2,Toc do 50,0.9195,1193,1194,47.72,47.76,2,72,evidence/video_02_0195_class02_0047.7s.jpg
+196,17,Cam di nguoc chieu,0.9022,1198,1198,47.92,47.92,1,122,evidence/video_02_0196_class17_0047.9s.jpg
+197,38,Di ben phai,0.9779,1199,1200,47.96,48.0,2,63,evidence/video_02_0197_class38_0048.0s.jpg
+198,13,Nhuong duong,0.9673,1200,1200,48.0,48.0,1,54,evidence/video_02_0198_class13_0048.0s.jpg
+199,38,Di ben phai,0.9245,1224,1224,48.96,48.96,1,80,evidence/video_02_0199_class38_0049.0s.jpg
+200,38,Di ben phai,0.9862,1231,1231,49.24,49.24,1,70,evidence/video_02_0200_class38_0049.2s.jpg
+201,38,Di ben phai,0.961,1244,1245,49.76,49.8,2,134,evidence/video_02_0201_class38_0049.8s.jpg
+202,38,Di ben phai,0.907,1253,1257,50.12,50.28,3,90,evidence/video_02_0202_class38_0050.1s.jpg
+203,38,Di ben phai,1.0,1255,1255,50.2,50.2,1,53,evidence/video_02_0203_class38_0050.2s.jpg
+204,5,Toc do 80,1.0,1261,1326,50.44,53.04,36,102,evidence/video_02_0204_class05_0050.4s.jpg
+205,38,Di ben phai,1.0,1280,1304,51.2,52.16,20,56,evidence/video_02_0205_class38_0051.2s.jpg
+206,13,Nhuong duong,0.934,1283,1283,51.32,51.32,1,68,evidence/video_02_0206_class13_0051.3s.jpg
+207,13,Nhuong duong,0.9351,1290,1291,51.6,51.64,2,43,evidence/video_02_0207_class13_0051.6s.jpg
+208,17,Cam di nguoc chieu,0.9531,1291,1291,51.64,51.64,1,54,evidence/video_02_0208_class17_0051.6s.jpg
+209,38,Di ben phai,1.0,1304,1308,52.16,52.32,5,63,evidence/video_02_0209_class38_0052.2s.jpg
+210,25,Cong truong,0.9402,1308,1308,52.32,52.32,1,39,evidence/video_02_0210_class25_0052.3s.jpg
+211,38,Di ben phai,0.9406,1311,1321,52.44,52.84,3,176,evidence/video_02_0211_class38_0052.4s.jpg
+212,13,Nhuong duong,0.9989,1320,1332,52.8,53.28,10,244,evidence/video_02_0212_class13_0052.8s.jpg
+213,13,Nhuong duong,0.9589,1322,1322,52.88,52.88,1,54,evidence/video_02_0213_class13_0052.9s.jpg
+214,11,Uu tien giao lo ke,0.9257,1324,1340,52.96,53.6,5,103,evidence/video_02_0214_class11_0053.0s.jpg
+215,38,Di ben phai,0.9997,1329,1329,53.16,53.16,1,83,evidence/video_02_0215_class38_0053.2s.jpg
+216,5,Toc do 80,0.9088,1332,1335,53.28,53.4,3,52,evidence/video_02_0216_class05_0053.3s.jpg
+217,38,Di ben phai,0.9977,1333,1334,53.32,53.36,2,104,evidence/video_02_0217_class38_0053.3s.jpg
+218,35,Chi di thang,0.9946,1336,1336,53.44,53.44,1,48,evidence/video_02_0218_class35_0053.4s.jpg
+219,17,Cam di nguoc chieu,0.9444,1341,1341,53.64,53.64,1,61,evidence/video_02_0219_class17_0053.6s.jpg
+220,17,Cam di nguoc chieu,0.9923,1347,1353,53.88,54.12,5,62,evidence/video_02_0220_class17_0053.9s.jpg
+221,17,Cam di nguoc chieu,0.9953,1348,1359,53.92,54.36,12,54,evidence/video_02_0221_class17_0053.9s.jpg
+222,13,Nhuong duong,0.9776,1348,1349,53.92,53.96,2,222,evidence/video_02_0222_class13_0053.9s.jpg
+223,13,Nhuong duong,0.9027,1348,1359,53.92,54.36,9,88,evidence/video_02_0223_class13_0053.9s.jpg
+224,35,Chi di thang,0.9863,1351,1367,54.04,54.68,4,76,evidence/video_02_0224_class35_0054.0s.jpg
+225,5,Toc do 80,0.9234,1355,1355,54.2,54.2,1,70,evidence/video_02_0225_class05_0054.2s.jpg
+226,17,Cam di nguoc chieu,0.9199,1364,1364,54.56,54.56,1,88,evidence/video_02_0226_class17_0054.6s.jpg
+227,5,Toc do 80,0.9646,1368,1369,54.72,54.76,2,102,evidence/video_02_0227_class05_0054.7s.jpg
+228,13,Nhuong duong,0.9998,1371,1509,54.84,60.36,136,701,evidence/video_02_0228_class13_0054.8s.jpg
+229,33,Re phai phia truoc,0.979,1376,1379,55.04,55.16,2,82,evidence/video_02_0229_class33_0055.0s.jpg
+230,17,Cam di nguoc chieu,0.9089,1376,1382,55.04,55.28,2,105,evidence/video_02_0230_class17_0055.0s.jpg
+231,1,Toc do 30,0.9487,1380,1380,55.2,55.2,1,147,evidence/video_02_0231_class01_0055.2s.jpg
+232,35,Chi di thang,0.9772,1386,1386,55.44,55.44,1,52,evidence/video_02_0232_class35_0055.4s.jpg
+233,38,Di ben phai,0.9659,1416,1416,56.64,56.64,1,80,evidence/video_02_0233_class38_0056.6s.jpg
+234,17,Cam di nguoc chieu,0.9641,1416,1416,56.64,56.64,1,107,evidence/video_02_0234_class17_0056.6s.jpg
+235,13,Nhuong duong,0.9326,1416,1440,56.64,57.6,18,108,evidence/video_02_0235_class13_0056.6s.jpg
+236,38,Di ben phai,0.9313,1425,1426,57.0,57.04,2,69,evidence/video_02_0236_class38_0057.0s.jpg
+237,13,Nhuong duong,0.998,1431,1439,57.24,57.56,9,52,evidence/video_02_0237_class13_0057.2s.jpg
+238,33,Re phai phia truoc,0.9999,1447,1450,57.88,58.0,3,71,evidence/video_02_0238_class33_0057.9s.jpg
+239,38,Di ben phai,0.9996,1449,1450,57.96,58.0,2,50,evidence/video_02_0239_class38_0058.0s.jpg
+240,38,Di ben phai,0.9979,1460,1462,58.4,58.48,3,64,evidence/video_02_0240_class38_0058.4s.jpg
+241,13,Nhuong duong,0.9047,1461,1465,58.44,58.6,3,140,evidence/video_02_0241_class13_0058.4s.jpg
+242,25,Cong truong,0.9573,1463,1463,58.52,58.52,1,54,evidence/video_02_0242_class25_0058.5s.jpg
+243,17,Cam di nguoc chieu,0.9255,1464,1470,58.56,58.8,3,50,evidence/video_02_0243_class17_0058.6s.jpg
+244,17,Cam di nguoc chieu,0.9731,1475,1475,59.0,59.0,1,54,evidence/video_02_0244_class17_0059.0s.jpg
+245,17,Cam di nguoc chieu,0.9293,1479,1485,59.16,59.4,4,74,evidence/video_02_0245_class17_0059.2s.jpg
+246,13,Nhuong duong,0.9985,1491,1517,59.64,60.68,19,76,evidence/video_02_0246_class13_0059.6s.jpg
+247,38,Di ben phai,0.9193,1526,1562,61.04,62.48,37,56,evidence/video_02_0247_class38_0061.0s.jpg
+248,38,Di ben phai,0.9386,1528,1528,61.12,61.12,1,88,evidence/video_02_0248_class38_0061.1s.jpg
+249,38,Di ben phai,0.965,1541,1564,61.64,62.56,17,78,evidence/video_02_0249_class38_0061.6s.jpg
+250,13,Nhuong duong,0.9945,1555,1555,62.2,62.2,1,40,evidence/video_02_0250_class13_0062.2s.jpg
+251,13,Nhuong duong,0.9164,1558,1571,62.32,62.84,8,208,evidence/video_02_0251_class13_0062.3s.jpg
+252,38,Di ben phai,0.9643,1579,1586,63.16,63.44,8,58,evidence/video_02_0252_class38_0063.2s.jpg
+253,13,Nhuong duong,0.9705,1580,1594,63.2,63.76,9,218,evidence/video_02_0253_class13_0063.2s.jpg
+254,38,Di ben phai,0.901,1604,1605,64.16,64.2,2,203,evidence/video_02_0254_class38_0064.2s.jpg
+255,38,Di ben phai,0.9408,1605,1623,64.2,64.92,12,65,evidence/video_02_0255_class38_0064.2s.jpg
+256,17,Cam di nguoc chieu,0.9922,1614,1616,64.56,64.64,2,174,evidence/video_02_0256_class17_0064.6s.jpg
+257,13,Nhuong duong,1.0,1615,1615,64.6,64.6,1,91,evidence/video_02_0257_class13_0064.6s.jpg
+258,17,Cam di nguoc chieu,0.9419,1617,1618,64.68,64.72,2,80,evidence/video_02_0258_class17_0064.7s.jpg
+259,1,Toc do 30,0.9524,1617,1618,64.68,64.72,2,290,evidence/video_02_0259_class01_0064.7s.jpg
+260,38,Di ben phai,0.9644,1640,1642,65.6,65.68,2,179,evidence/video_02_0260_class38_0065.6s.jpg
+261,17,Cam di nguoc chieu,0.9966,1644,1644,65.76,65.76,1,72,evidence/video_02_0261_class17_0065.8s.jpg
+262,13,Nhuong duong,0.9983,1644,1652,65.76,66.08,8,84,evidence/video_02_0262_class13_0065.8s.jpg
+263,25,Cong truong,0.9556,1651,1662,66.04,66.48,9,90,evidence/video_02_0263_class25_0066.0s.jpg
+264,31,Thu hoang,0.9099,1658,1658,66.32,66.32,1,65,evidence/video_02_0264_class31_0066.3s.jpg
+265,14,STOP,0.9059,1670,1670,66.8,66.8,1,46,evidence/video_02_0265_class14_0066.8s.jpg
+266,14,STOP,0.9703,1689,1689,67.56,67.56,1,52,evidence/video_02_0266_class14_0067.6s.jpg
+267,13,Nhuong duong,0.9849,1705,1720,68.2,68.8,13,301,evidence/video_02_0267_class13_0068.2s.jpg
+268,38,Di ben phai,0.9951,1708,1741,68.32,69.64,28,104,evidence/video_02_0268_class38_0068.3s.jpg
+269,17,Cam di nguoc chieu,0.9384,1708,1708,68.32,68.32,1,72,evidence/video_02_0269_class17_0068.3s.jpg
+270,31,Thu hoang,0.9992,1716,1716,68.64,68.64,1,96,evidence/video_02_0270_class31_0068.6s.jpg
+271,14,STOP,0.9707,1740,1772,69.6,70.88,25,60,evidence/video_02_0271_class14_0069.6s.jpg
+272,17,Cam di nguoc chieu,0.964,1744,1744,69.76,69.76,1,92,evidence/video_02_0272_class17_0069.8s.jpg
+273,13,Nhuong duong,0.9634,1751,1753,70.04,70.12,2,104,evidence/video_02_0273_class13_0070.0s.jpg
+274,38,Di ben phai,0.9862,1753,1755,70.12,70.2,3,57,evidence/video_02_0274_class38_0070.1s.jpg
+275,38,Di ben phai,0.9929,1766,1774,70.64,70.96,6,276,evidence/video_02_0275_class38_0070.6s.jpg
+276,13,Nhuong duong,0.9761,1766,1777,70.64,71.08,12,296,evidence/video_02_0276_class13_0070.6s.jpg
+277,38,Di ben phai,0.9973,1775,1776,71.0,71.04,2,68,evidence/video_02_0277_class38_0071.0s.jpg
+278,13,Nhuong duong,0.9969,1781,1781,71.24,71.24,1,45,evidence/video_02_0278_class13_0071.2s.jpg
+279,35,Chi di thang,0.9893,1785,1785,71.4,71.4,1,106,evidence/video_02_0279_class35_0071.4s.jpg
+280,38,Di ben phai,0.9828,1802,1808,72.08,72.32,2,84,evidence/video_02_0280_class38_0072.1s.jpg
+281,38,Di ben phai,0.9593,1811,1818,72.44,72.72,5,182,evidence/video_02_0281_class38_0072.4s.jpg
+282,38,Di ben phai,0.9975,1836,1856,73.44,74.24,16,98,evidence/video_02_0282_class38_0073.4s.jpg
+283,38,Di ben phai,0.9355,1836,1856,73.44,74.24,11,200,evidence/video_02_0283_class38_0073.4s.jpg
+284,13,Nhuong duong,0.9026,1838,1838,73.52,73.52,1,41,evidence/video_02_0284_class13_0073.5s.jpg
+285,11,Uu tien giao lo ke,0.953,1848,1850,73.92,74.0,2,95,evidence/video_02_0285_class11_0073.9s.jpg
+286,38,Di ben phai,0.9949,1859,1859,74.36,74.36,1,71,evidence/video_02_0286_class38_0074.4s.jpg
+287,17,Cam di nguoc chieu,0.9846,1861,1877,74.44,75.08,17,58,evidence/video_02_0287_class17_0074.4s.jpg
+288,13,Nhuong duong,0.9119,1864,1867,74.56,74.68,4,101,evidence/video_02_0288_class13_0074.6s.jpg
+289,13,Nhuong duong,0.9863,1872,1875,74.88,75.0,3,59,evidence/video_02_0289_class13_0074.9s.jpg
+290,38,Di ben phai,0.9989,1874,1876,74.96,75.04,3,120,evidence/video_02_0290_class38_0075.0s.jpg
+291,11,Uu tien giao lo ke,0.9094,1878,1883,75.12,75.32,3,154,evidence/video_02_0291_class11_0075.1s.jpg
+292,38,Di ben phai,0.9983,1882,1884,75.28,75.36,3,102,evidence/video_02_0292_class38_0075.3s.jpg
+293,38,Di ben phai,0.9314,1887,1907,75.48,76.28,10,89,evidence/video_02_0293_class38_0075.5s.jpg
+294,38,Di ben phai,0.9803,1894,1895,75.76,75.8,2,87,evidence/video_02_0294_class38_0075.8s.jpg
+295,25,Cong truong,0.9274,1905,1906,76.2,76.24,2,72,evidence/video_02_0295_class25_0076.2s.jpg
+296,33,Re phai phia truoc,0.9138,1919,1919,76.76,76.76,1,120,evidence/video_02_0296_class33_0076.8s.jpg
+297,13,Nhuong duong,0.9567,1927,1929,77.08,77.16,3,55,evidence/video_02_0297_class13_0077.1s.jpg
+298,38,Di ben phai,0.9236,1931,1932,77.24,77.28,2,149,evidence/video_02_0298_class38_0077.2s.jpg
+299,38,Di ben phai,0.9991,2046,2073,81.84,82.92,25,66,evidence/video_02_0299_class38_0081.8s.jpg
+300,13,Nhuong duong,0.9883,2048,2067,81.92,82.68,14,50,evidence/video_02_0300_class13_0081.9s.jpg
+301,38,Di ben phai,0.9991,2084,2085,83.36,83.4,2,51,evidence/video_02_0301_class38_0083.4s.jpg
+302,35,Chi di thang,0.9737,2093,2107,83.72,84.28,3,144,evidence/video_02_0302_class35_0083.7s.jpg
+303,17,Cam di nguoc chieu,0.9402,2107,2107,84.28,84.28,1,73,evidence/video_02_0303_class17_0084.3s.jpg
+304,38,Di ben phai,0.9321,2127,2127,85.08,85.08,1,78,evidence/video_02_0304_class38_0085.1s.jpg
+305,13,Nhuong duong,0.9739,2146,2162,85.84,86.48,9,156,evidence/video_02_0305_class13_0085.8s.jpg
+306,13,Nhuong duong,0.9916,2159,2195,86.36,87.8,27,636,evidence/video_02_0306_class13_0086.4s.jpg
+307,18,Nguy hiem khac,0.9839,2172,2172,86.88,86.88,1,84,evidence/video_02_0307_class18_0086.9s.jpg
+308,38,Di ben phai,0.9169,2173,2173,86.92,86.92,1,41,evidence/video_02_0308_class38_0086.9s.jpg
+309,38,Di ben phai,0.9975,2180,2180,87.2,87.2,1,68,evidence/video_02_0309_class38_0087.2s.jpg
+310,13,Nhuong duong,0.9959,2183,2188,87.32,87.52,6,62,evidence/video_02_0310_class13_0087.3s.jpg
+311,13,Nhuong duong,0.9066,2187,2200,87.48,88.0,8,72,evidence/video_02_0311_class13_0087.5s.jpg
+312,13,Nhuong duong,0.9744,2189,2197,87.56,87.88,3,310,evidence/video_02_0312_class13_0087.6s.jpg
+313,38,Di ben phai,0.9885,2203,2204,88.12,88.16,2,94,evidence/video_02_0313_class38_0088.1s.jpg
+314,38,Di ben phai,0.9982,2204,2207,88.16,88.28,4,70,evidence/video_02_0314_class38_0088.2s.jpg
+315,38,Di ben phai,0.9893,2207,2216,88.28,88.64,5,188,evidence/video_02_0315_class38_0088.3s.jpg
+316,13,Nhuong duong,0.9823,2216,2216,88.64,88.64,1,58,evidence/video_02_0316_class13_0088.6s.jpg
+317,14,STOP,0.9954,2237,2237,89.48,89.48,1,114,evidence/video_02_0317_class14_0089.5s.jpg
+318,38,Di ben phai,0.9989,2239,2259,89.56,90.36,21,102,evidence/video_02_0318_class38_0089.6s.jpg
+319,14,STOP,0.98,2241,2242,89.64,89.68,2,116,evidence/video_02_0319_class14_0089.6s.jpg
+320,35,Chi di thang,0.995,2242,2245,89.68,89.8,2,76,evidence/video_02_0320_class35_0089.7s.jpg
+321,35,Chi di thang,0.9371,2246,2247,89.84,89.88,2,63,evidence/video_02_0321_class35_0089.8s.jpg
+322,38,Di ben phai,0.9906,2247,2255,89.88,90.2,9,62,evidence/video_02_0322_class38_0089.9s.jpg
+323,18,Nguy hiem khac,0.9174,2253,2254,90.12,90.16,2,403,evidence/video_02_0323_class18_0090.1s.jpg
+324,38,Di ben phai,0.9459,2261,2264,90.44,90.56,4,69,evidence/video_02_0324_class38_0090.4s.jpg
+325,13,Nhuong duong,0.9747,2267,2267,90.68,90.68,1,70,evidence/video_02_0325_class13_0090.7s.jpg
+326,31,Thu hoang,0.9157,2270,2271,90.8,90.84,2,65,evidence/video_02_0326_class31_0090.8s.jpg
+327,13,Nhuong duong,0.9362,2273,2273,90.92,90.92,1,125,evidence/video_02_0327_class13_0090.9s.jpg
+328,31,Thu hoang,0.9926,2274,2275,90.96,91.0,2,68,evidence/video_02_0328_class31_0091.0s.jpg
+329,38,Di ben phai,0.9033,2284,2291,91.36,91.64,2,102,evidence/video_02_0329_class38_0091.4s.jpg
+330,38,Di ben phai,0.9999,2285,2322,91.4,92.88,23,350,evidence/video_02_0330_class38_0091.4s.jpg
+331,38,Di ben phai,0.9834,2286,2293,91.44,91.72,5,180,evidence/video_02_0331_class38_0091.4s.jpg
+332,38,Di ben phai,0.9822,2287,2290,91.48,91.6,4,160,evidence/video_02_0332_class38_0091.5s.jpg
+333,13,Nhuong duong,0.9373,2288,2291,91.52,91.64,4,118,evidence/video_02_0333_class13_0091.5s.jpg
+334,38,Di ben phai,0.9668,2288,2290,91.52,91.6,2,204,evidence/video_02_0334_class38_0091.5s.jpg
+335,38,Di ben phai,0.999,2292,2322,91.68,92.88,18,157,evidence/video_02_0335_class38_0091.7s.jpg
+336,38,Di ben phai,0.9146,2293,2308,91.72,92.32,13,696,evidence/video_02_0336_class38_0091.7s.jpg
+337,38,Di ben phai,0.9896,2298,2300,91.92,92.0,3,96,evidence/video_02_0337_class38_0091.9s.jpg
+338,38,Di ben phai,0.9715,2298,2298,91.92,91.92,1,60,evidence/video_02_0338_class38_0091.9s.jpg
+339,33,Re phai phia truoc,0.9541,2299,2348,91.96,93.92,35,126,evidence/video_02_0339_class33_0092.0s.jpg
+340,38,Di ben phai,0.982,2302,2302,92.08,92.08,1,66,evidence/video_02_0340_class38_0092.1s.jpg
+341,38,Di ben phai,0.9561,2304,2304,92.16,92.16,1,48,evidence/video_02_0341_class38_0092.2s.jpg
+342,13,Nhuong duong,1.0,2304,2311,92.16,92.44,6,235,evidence/video_02_0342_class13_0092.2s.jpg
+343,38,Di ben phai,0.9176,2320,2324,92.8,92.96,3,322,evidence/video_02_0343_class38_0092.8s.jpg
+344,38,Di ben phai,0.9999,2321,2337,92.84,93.48,17,97,evidence/video_02_0344_class38_0092.8s.jpg
+345,38,Di ben phai,0.9891,2322,2322,92.88,92.88,1,63,evidence/video_02_0345_class38_0092.9s.jpg
+346,38,Di ben phai,0.957,2333,2339,93.32,93.56,5,51,evidence/video_02_0346_class38_0093.3s.jpg
+347,38,Di ben phai,0.9105,2333,2334,93.32,93.36,2,82,evidence/video_02_0347_class38_0093.3s.jpg
+348,38,Di ben phai,0.9467,2339,2353,93.56,94.12,5,183,evidence/video_02_0348_class38_0093.6s.jpg
+349,38,Di ben phai,1.0,2340,2344,93.6,93.76,2,107,evidence/video_02_0349_class38_0093.6s.jpg
+350,33,Re phai phia truoc,0.9995,2342,2373,93.68,94.92,13,89,evidence/video_02_0350_class33_0093.7s.jpg
+351,13,Nhuong duong,0.9004,2345,2345,93.8,93.8,1,74,evidence/video_02_0351_class13_0093.8s.jpg
+352,38,Di ben phai,0.9461,2350,2350,94.0,94.0,1,622,evidence/video_02_0352_class38_0094.0s.jpg
+353,38,Di ben phai,0.9938,2352,2352,94.08,94.08,1,70,evidence/video_02_0353_class38_0094.1s.jpg
+354,13,Nhuong duong,0.9864,2354,2360,94.16,94.4,4,112,evidence/video_02_0354_class13_0094.2s.jpg
+355,38,Di ben phai,0.9999,2360,2372,94.4,94.88,5,201,evidence/video_02_0355_class38_0094.4s.jpg
+356,33,Re phai phia truoc,0.9666,2363,2371,94.52,94.84,4,134,evidence/video_02_0356_class33_0094.5s.jpg
+357,33,Re phai phia truoc,0.9447,2365,2366,94.6,94.64,2,81,evidence/video_02_0357_class33_0094.6s.jpg
+358,18,Nguy hiem khac,0.9323,2369,2374,94.76,94.96,6,68,evidence/video_02_0358_class18_0094.8s.jpg
+359,33,Re phai phia truoc,0.966,2370,2401,94.8,96.04,15,158,evidence/video_02_0359_class33_0094.8s.jpg
+360,38,Di ben phai,0.9957,2371,2468,94.84,98.72,64,250,evidence/video_02_0360_class38_0094.8s.jpg
+361,38,Di ben phai,0.9985,2382,2382,95.28,95.28,1,109,evidence/video_02_0361_class38_0095.3s.jpg
+362,38,Di ben phai,0.9093,2387,2387,95.48,95.48,1,55,evidence/video_02_0362_class38_0095.5s.jpg
+363,38,Di ben phai,0.963,2388,2407,95.52,96.28,16,421,evidence/video_02_0363_class38_0095.5s.jpg
+364,38,Di ben phai,0.9985,2388,2389,95.52,95.56,2,81,evidence/video_02_0364_class38_0095.5s.jpg
+365,38,Di ben phai,0.959,2393,2401,95.72,96.04,5,460,evidence/video_02_0365_class38_0095.7s.jpg
+366,38,Di ben phai,0.9992,2394,2408,95.76,96.32,6,124,evidence/video_02_0366_class38_0095.8s.jpg
+367,38,Di ben phai,0.997,2396,2396,95.84,95.84,1,87,evidence/video_02_0367_class38_0095.8s.jpg
+368,38,Di ben phai,0.9964,2400,2400,96.0,96.0,1,48,evidence/video_02_0368_class38_0096.0s.jpg
+369,38,Di ben phai,0.9122,2400,2400,96.0,96.0,1,214,evidence/video_02_0369_class38_0096.0s.jpg
+370,35,Chi di thang,0.9173,2415,2438,96.6,97.52,16,54,evidence/video_02_0370_class35_0096.6s.jpg
+371,38,Di ben phai,0.9962,2424,2430,96.96,97.2,4,179,evidence/video_02_0371_class38_0097.0s.jpg
+372,38,Di ben phai,0.9958,2428,2453,97.12,98.12,14,169,evidence/video_02_0372_class38_0097.1s.jpg
+373,38,Di ben phai,0.9637,2432,2432,97.28,97.28,1,78,evidence/video_02_0373_class38_0097.3s.jpg
+374,38,Di ben phai,0.9736,2434,2437,97.36,97.48,3,119,evidence/video_02_0374_class38_0097.4s.jpg
+375,33,Re phai phia truoc,0.9619,2435,2440,97.4,97.6,2,52,evidence/video_02_0375_class33_0097.4s.jpg
+376,35,Chi di thang,0.9478,2448,2455,97.92,98.2,5,216,evidence/video_02_0376_class35_0097.9s.jpg
+377,38,Di ben phai,0.9784,2452,2486,98.08,99.44,31,104,evidence/video_02_0377_class38_0098.1s.jpg
+378,33,Re phai phia truoc,0.9007,2456,2456,98.24,98.24,1,74,evidence/video_02_0378_class33_0098.2s.jpg
+379,38,Di ben phai,0.9181,2465,2487,98.6,99.48,12,96,evidence/video_02_0379_class38_0098.6s.jpg
+380,35,Chi di thang,0.9383,2474,2474,98.96,98.96,1,102,evidence/video_02_0380_class35_0099.0s.jpg
+381,38,Di ben phai,0.9228,2479,2486,99.16,99.44,7,62,evidence/video_02_0381_class38_0099.2s.jpg
+382,38,Di ben phai,0.9981,2485,2485,99.4,99.4,1,54,evidence/video_02_0382_class38_0099.4s.jpg
+383,38,Di ben phai,0.9889,2486,2487,99.44,99.48,2,80,evidence/video_02_0383_class38_0099.4s.jpg
+384,25,Cong truong,0.9934,2496,2543,99.84,101.72,44,166,evidence/video_02_0384_class25_0099.8s.jpg
+385,38,Di ben phai,0.9349,2503,2531,100.12,101.24,18,98,evidence/video_02_0385_class38_0100.1s.jpg
+386,38,Di ben phai,0.9054,2503,2531,100.12,101.24,16,142,evidence/video_02_0386_class38_0100.1s.jpg
+387,38,Di ben phai,0.9859,2506,2506,100.24,100.24,1,53,evidence/video_02_0387_class38_0100.2s.jpg
+388,38,Di ben phai,0.9927,2510,2513,100.4,100.52,4,39,evidence/video_02_0388_class38_0100.4s.jpg
+389,33,Re phai phia truoc,0.996,2520,2534,100.8,101.36,7,162,evidence/video_02_0389_class33_0100.8s.jpg
+390,33,Re phai phia truoc,0.9227,2523,2523,100.92,100.92,1,52,evidence/video_02_0390_class33_0100.9s.jpg
+391,35,Chi di thang,0.9668,2524,2524,100.96,100.96,1,73,evidence/video_02_0391_class35_0101.0s.jpg
+392,5,Toc do 80,0.9319,2534,2538,101.36,101.52,4,91,evidence/video_02_0392_class05_0101.4s.jpg
+393,38,Di ben phai,0.9261,2536,2541,101.44,101.64,6,89,evidence/video_02_0393_class38_0101.4s.jpg
+394,38,Di ben phai,0.9866,2537,2537,101.48,101.48,1,63,evidence/video_02_0394_class38_0101.5s.jpg
+395,25,Cong truong,0.9894,2542,2552,101.68,102.08,10,345,evidence/video_02_0395_class25_0101.7s.jpg
+396,38,Di ben phai,0.9269,2543,2554,101.72,102.16,7,125,evidence/video_02_0396_class38_0101.7s.jpg
+397,38,Di ben phai,0.9836,2544,2553,101.76,102.12,5,88,evidence/video_02_0397_class38_0101.8s.jpg
+398,1,Toc do 30,0.9573,2545,2546,101.8,101.84,2,352,evidence/video_02_0398_class01_0101.8s.jpg
+399,38,Di ben phai,0.9611,2545,2555,101.8,102.2,5,227,evidence/video_02_0399_class38_0101.8s.jpg
+400,38,Di ben phai,0.9377,2548,2548,101.92,101.92,1,41,evidence/video_02_0400_class38_0101.9s.jpg
+401,38,Di ben phai,0.9511,2550,2550,102.0,102.0,1,98,evidence/video_02_0401_class38_0102.0s.jpg
+402,38,Di ben phai,0.9913,2551,2551,102.04,102.04,1,95,evidence/video_02_0402_class38_0102.0s.jpg
+403,38,Di ben phai,0.9861,2552,2554,102.08,102.16,2,72,evidence/video_02_0403_class38_0102.1s.jpg
+404,38,Di ben phai,0.9987,2552,2556,102.08,102.24,2,77,evidence/video_02_0404_class38_0102.1s.jpg
+405,38,Di ben phai,0.9274,2552,2552,102.08,102.08,1,83,evidence/video_02_0405_class38_0102.1s.jpg
+406,17,Cam di nguoc chieu,1.0,2553,2553,102.12,102.12,1,70,evidence/video_02_0406_class17_0102.1s.jpg
+407,38,Di ben phai,0.9725,2556,2556,102.24,102.24,1,48,evidence/video_02_0407_class38_0102.2s.jpg
+408,38,Di ben phai,0.9929,2558,2563,102.32,102.52,4,140,evidence/video_02_0408_class38_0102.3s.jpg
+409,38,Di ben phai,0.9982,2560,2561,102.4,102.44,2,72,evidence/video_02_0409_class38_0102.4s.jpg
+410,38,Di ben phai,0.9275,2560,2560,102.4,102.4,1,187,evidence/video_02_0410_class38_0102.4s.jpg
+411,38,Di ben phai,0.9984,2566,2566,102.64,102.64,1,72,evidence/video_02_0411_class38_0102.6s.jpg
+412,33,Re phai phia truoc,0.9328,2567,2567,102.68,102.68,1,117,evidence/video_02_0412_class33_0102.7s.jpg
+413,33,Re phai phia truoc,0.9944,2571,2571,102.84,102.84,1,80,evidence/video_02_0413_class33_0102.8s.jpg
+414,17,Cam di nguoc chieu,0.9042,2572,2572,102.88,102.88,1,80,evidence/video_02_0414_class17_0102.9s.jpg
+415,38,Di ben phai,0.9293,2574,2576,102.96,103.04,2,146,evidence/video_02_0415_class38_0103.0s.jpg
+416,17,Cam di nguoc chieu,0.9006,2575,2575,103.0,103.0,1,82,evidence/video_02_0416_class17_0103.0s.jpg
+417,38,Di ben phai,0.9935,2578,2578,103.12,103.12,1,48,evidence/video_02_0417_class38_0103.1s.jpg
+418,38,Di ben phai,0.974,2578,2578,103.12,103.12,1,50,evidence/video_02_0418_class38_0103.1s.jpg
+419,38,Di ben phai,0.9999,2579,2600,103.16,104.0,19,144,evidence/video_02_0419_class38_0103.2s.jpg
+420,17,Cam di nguoc chieu,0.9546,2581,2582,103.24,103.28,2,90,evidence/video_02_0420_class17_0103.2s.jpg
+421,35,Chi di thang,0.9217,2584,2590,103.36,103.6,5,241,evidence/video_02_0421_class35_0103.4s.jpg
+422,17,Cam di nguoc chieu,0.9097,2584,2584,103.36,103.36,1,72,evidence/video_02_0422_class17_0103.4s.jpg
+423,38,Di ben phai,0.9067,2586,2613,103.44,104.52,22,140,evidence/video_02_0423_class38_0103.4s.jpg
+424,38,Di ben phai,0.9993,2588,2609,103.52,104.36,18,175,evidence/video_02_0424_class38_0103.5s.jpg
+425,13,Nhuong duong,0.9024,2590,2590,103.6,103.6,1,86,evidence/video_02_0425_class13_0103.6s.jpg
+426,38,Di ben phai,0.9162,2594,2596,103.76,103.84,3,119,evidence/video_02_0426_class38_0103.8s.jpg
+427,38,Di ben phai,0.9208,2594,2594,103.76,103.76,1,54,evidence/video_02_0427_class38_0103.8s.jpg
+428,38,Di ben phai,0.9266,2595,2600,103.8,104.0,3,628,evidence/video_02_0428_class38_0103.8s.jpg
+429,13,Nhuong duong,0.9665,2597,2604,103.88,104.16,6,478,evidence/video_02_0429_class13_0103.9s.jpg
+430,38,Di ben phai,0.9562,2597,2597,103.88,103.88,1,47,evidence/video_02_0430_class38_0103.9s.jpg
+431,13,Nhuong duong,0.9786,2599,2599,103.96,103.96,1,262,evidence/video_02_0431_class13_0104.0s.jpg
+432,1,Toc do 30,0.943,2601,2601,104.04,104.04,1,185,evidence/video_02_0432_class01_0104.0s.jpg
+433,38,Di ben phai,0.9743,2604,2605,104.16,104.2,2,93,evidence/video_02_0433_class38_0104.2s.jpg
+434,38,Di ben phai,0.9883,2606,2606,104.24,104.24,1,44,evidence/video_02_0434_class38_0104.2s.jpg
+435,13,Nhuong duong,0.9796,2606,2616,104.24,104.64,6,216,evidence/video_02_0435_class13_0104.2s.jpg
+436,38,Di ben phai,0.9834,2609,2612,104.36,104.48,2,56,evidence/video_02_0436_class38_0104.4s.jpg
+437,5,Toc do 80,0.969,2612,2613,104.48,104.52,2,254,evidence/video_02_0437_class05_0104.5s.jpg
+438,38,Di ben phai,0.9999,2616,2618,104.64,104.72,3,75,evidence/video_02_0438_class38_0104.6s.jpg
+439,38,Di ben phai,0.9912,2616,2625,104.64,105.0,8,89,evidence/video_02_0439_class38_0104.6s.jpg
+440,38,Di ben phai,1.0,2620,2622,104.8,104.88,3,69,evidence/video_02_0440_class38_0104.8s.jpg
+441,38,Di ben phai,0.9801,2623,2629,104.92,105.16,4,104,evidence/video_02_0441_class38_0104.9s.jpg
+442,13,Nhuong duong,0.9899,2625,2631,105.0,105.24,3,74,evidence/video_02_0442_class13_0105.0s.jpg
+443,1,Toc do 30,0.9599,2628,2628,105.12,105.12,1,133,evidence/video_02_0443_class01_0105.1s.jpg
+444,38,Di ben phai,0.9988,2633,2650,105.32,106.0,11,56,evidence/video_02_0444_class38_0105.3s.jpg
+445,13,Nhuong duong,0.9984,2639,2643,105.56,105.72,5,58,evidence/video_02_0445_class13_0105.6s.jpg
+446,13,Nhuong duong,0.9795,2643,2651,105.72,106.04,5,75,evidence/video_02_0446_class13_0105.7s.jpg
+447,33,Re phai phia truoc,0.9719,2644,2661,105.76,106.44,17,40,evidence/video_02_0447_class33_0105.8s.jpg
+448,11,Uu tien giao lo ke,0.9617,2645,2645,105.8,105.8,1,65,evidence/video_02_0448_class11_0105.8s.jpg
+449,5,Toc do 80,0.9564,2645,2649,105.8,105.96,2,69,evidence/video_02_0449_class05_0105.8s.jpg
+450,13,Nhuong duong,0.9241,2647,2656,105.88,106.24,6,212,evidence/video_02_0450_class13_0105.9s.jpg
+451,17,Cam di nguoc chieu,0.9612,2647,2647,105.88,105.88,1,61,evidence/video_02_0451_class17_0105.9s.jpg
+452,13,Nhuong duong,0.9943,2648,2648,105.92,105.92,1,62,evidence/video_02_0452_class13_0105.9s.jpg
+453,31,Thu hoang,0.9481,2648,2648,105.92,105.92,1,142,evidence/video_02_0453_class31_0105.9s.jpg
+454,31,Thu hoang,0.9154,2650,2650,106.0,106.0,1,76,evidence/video_02_0454_class31_0106.0s.jpg
+455,31,Thu hoang,0.9305,2659,2661,106.36,106.44,2,66,evidence/video_02_0455_class31_0106.4s.jpg
+456,18,Nguy hiem khac,0.9033,2659,2659,106.36,106.36,1,54,evidence/video_02_0456_class18_0106.4s.jpg
+457,35,Chi di thang,0.9134,2665,2665,106.6,106.6,1,40,evidence/video_02_0457_class35_0106.6s.jpg
+458,11,Uu tien giao lo ke,0.9415,2666,2666,106.64,106.64,1,67,evidence/video_02_0458_class11_0106.6s.jpg
+459,5,Toc do 80,0.9876,2667,2673,106.68,106.92,6,93,evidence/video_02_0459_class05_0106.7s.jpg
+460,1,Toc do 30,0.9017,2668,2668,106.72,106.72,1,42,evidence/video_02_0460_class01_0106.7s.jpg
+461,13,Nhuong duong,0.9525,2670,2670,106.8,106.8,1,98,evidence/video_02_0461_class13_0106.8s.jpg
+462,35,Chi di thang,0.99,2672,2682,106.88,107.28,6,44,evidence/video_02_0462_class35_0106.9s.jpg
+463,13,Nhuong duong,0.984,2672,2672,106.88,106.88,1,69,evidence/video_02_0463_class13_0106.9s.jpg
+464,31,Thu hoang,0.9843,2673,2673,106.92,106.92,1,48,evidence/video_02_0464_class31_0106.9s.jpg
+465,17,Cam di nguoc chieu,0.9543,2676,2680,107.04,107.2,3,79,evidence/video_02_0465_class17_0107.0s.jpg
+466,25,Cong truong,0.9319,2676,2676,107.04,107.04,1,98,evidence/video_02_0466_class25_0107.0s.jpg
+467,17,Cam di nguoc chieu,0.9104,2676,2676,107.04,107.04,1,48,evidence/video_02_0467_class17_0107.0s.jpg
+468,31,Thu hoang,0.9058,2676,2677,107.04,107.08,2,82,evidence/video_02_0468_class31_0107.0s.jpg
+469,13,Nhuong duong,0.9757,2677,2681,107.08,107.24,3,76,evidence/video_02_0469_class13_0107.1s.jpg
+470,38,Di ben phai,0.9844,2680,2680,107.2,107.2,1,68,evidence/video_02_0470_class38_0107.2s.jpg
+471,38,Di ben phai,0.9108,2681,2681,107.24,107.24,1,57,evidence/video_02_0471_class38_0107.2s.jpg
+472,38,Di ben phai,0.969,2682,2682,107.28,107.28,1,266,evidence/video_02_0472_class38_0107.3s.jpg
+473,38,Di ben phai,0.9998,2684,2696,107.36,107.84,11,130,evidence/video_02_0473_class38_0107.4s.jpg
+474,38,Di ben phai,0.9512,2686,2689,107.44,107.56,3,65,evidence/video_02_0474_class38_0107.4s.jpg
+475,38,Di ben phai,0.9574,2686,2698,107.44,107.92,8,163,evidence/video_02_0475_class38_0107.4s.jpg
+476,17,Cam di nguoc chieu,0.9807,2688,2696,107.52,107.84,6,51,evidence/video_02_0476_class17_0107.5s.jpg
+477,38,Di ben phai,0.9889,2688,2691,107.52,107.64,4,156,evidence/video_02_0477_class38_0107.5s.jpg
+478,17,Cam di nguoc chieu,0.9557,2688,2690,107.52,107.6,3,73,evidence/video_02_0478_class17_0107.5s.jpg
+479,38,Di ben phai,0.9086,2689,2689,107.56,107.56,1,84,evidence/video_02_0479_class38_0107.6s.jpg
+480,38,Di ben phai,0.986,2691,2696,107.64,107.84,3,46,evidence/video_02_0480_class38_0107.6s.jpg
+481,1,Toc do 30,0.9836,2691,2692,107.64,107.68,2,126,evidence/video_02_0481_class01_0107.6s.jpg
+482,38,Di ben phai,0.9801,2691,2693,107.64,107.72,2,240,evidence/video_02_0482_class38_0107.6s.jpg
+483,38,Di ben phai,0.9061,2691,2691,107.64,107.64,1,65,evidence/video_02_0483_class38_0107.6s.jpg
+484,17,Cam di nguoc chieu,0.9652,2693,2694,107.72,107.76,2,80,evidence/video_02_0484_class17_0107.7s.jpg
+485,38,Di ben phai,0.9312,2694,2696,107.76,107.84,2,68,evidence/video_02_0485_class38_0107.8s.jpg
+486,5,Toc do 80,0.9476,2695,2695,107.8,107.8,1,100,evidence/video_02_0486_class05_0107.8s.jpg
+487,17,Cam di nguoc chieu,0.9844,2700,2700,108.0,108.0,1,48,evidence/video_02_0487_class17_0108.0s.jpg
+488,38,Di ben phai,0.9844,2700,2714,108.0,108.56,9,232,evidence/video_02_0488_class38_0108.0s.jpg
+489,17,Cam di nguoc chieu,0.9625,2701,2703,108.04,108.12,3,54,evidence/video_02_0489_class17_0108.0s.jpg
+490,5,Toc do 80,0.9304,2710,2710,108.4,108.4,1,304,evidence/video_02_0490_class05_0108.4s.jpg
+491,38,Di ben phai,0.9979,2711,2713,108.44,108.52,3,48,evidence/video_02_0491_class38_0108.4s.jpg
+492,17,Cam di nguoc chieu,0.957,2712,2740,108.48,109.6,28,56,evidence/video_02_0492_class17_0108.5s.jpg
+493,17,Cam di nguoc chieu,0.9359,2712,2712,108.48,108.48,1,64,evidence/video_02_0493_class17_0108.5s.jpg
+494,35,Chi di thang,0.9336,2713,2713,108.52,108.52,1,70,evidence/video_02_0494_class35_0108.5s.jpg
+495,38,Di ben phai,0.9196,2713,2714,108.52,108.56,2,109,evidence/video_02_0495_class38_0108.5s.jpg
+496,38,Di ben phai,0.9613,2715,2715,108.6,108.6,1,50,evidence/video_02_0496_class38_0108.6s.jpg
+497,17,Cam di nguoc chieu,0.9445,2716,2716,108.64,108.64,1,54,evidence/video_02_0497_class17_0108.6s.jpg
+498,35,Chi di thang,0.9416,2716,2716,108.64,108.64,1,72,evidence/video_02_0498_class35_0108.6s.jpg
+499,13,Nhuong duong,0.9769,2716,2727,108.64,109.08,4,117,evidence/video_02_0499_class13_0108.6s.jpg
+500,1,Toc do 30,0.9774,2718,2741,108.72,109.64,19,108,evidence/video_02_0500_class01_0108.7s.jpg
+501,35,Chi di thang,0.9458,2721,2721,108.84,108.84,1,58,evidence/video_02_0501_class35_0108.8s.jpg
+502,17,Cam di nguoc chieu,0.9034,2731,2731,109.24,109.24,1,82,evidence/video_02_0502_class17_0109.2s.jpg
+503,13,Nhuong duong,0.93,2733,2733,109.32,109.32,1,70,evidence/video_02_0503_class13_0109.3s.jpg
+504,31,Thu hoang,0.9863,2737,2742,109.48,109.68,4,164,evidence/video_02_0504_class31_0109.5s.jpg
+505,38,Di ben phai,0.9376,2746,2746,109.84,109.84,1,77,evidence/video_02_0505_class38_0109.8s.jpg
+506,13,Nhuong duong,0.9287,2748,2749,109.92,109.96,2,240,evidence/video_02_0506_class13_0109.9s.jpg
+507,38,Di ben phai,0.9859,2751,2751,110.04,110.04,1,76,evidence/video_02_0507_class38_0110.0s.jpg
+508,35,Chi di thang,0.9414,2753,2754,110.12,110.16,2,98,evidence/video_02_0508_class35_0110.1s.jpg
+509,38,Di ben phai,0.9478,2754,2754,110.16,110.16,1,160,evidence/video_02_0509_class38_0110.2s.jpg
+510,17,Cam di nguoc chieu,0.9943,2755,2755,110.2,110.2,1,48,evidence/video_02_0510_class17_0110.2s.jpg
+511,17,Cam di nguoc chieu,0.9978,2756,2756,110.24,110.24,1,58,evidence/video_02_0511_class17_0110.2s.jpg
+512,17,Cam di nguoc chieu,0.9998,2757,2758,110.28,110.32,2,78,evidence/video_02_0512_class17_0110.3s.jpg
+513,17,Cam di nguoc chieu,0.9675,2758,2758,110.32,110.32,1,166,evidence/video_02_0513_class17_0110.3s.jpg
+514,38,Di ben phai,0.9644,2769,2769,110.76,110.76,1,176,evidence/video_02_0514_class38_0110.8s.jpg
+515,38,Di ben phai,0.9962,2771,2777,110.84,111.08,2,46,evidence/video_02_0515_class38_0110.8s.jpg
+516,35,Chi di thang,0.9832,2771,2771,110.84,110.84,1,90,evidence/video_02_0516_class35_0110.8s.jpg
+517,38,Di ben phai,0.9974,2775,2776,111.0,111.04,2,58,evidence/video_02_0517_class38_0111.0s.jpg
+518,17,Cam di nguoc chieu,0.9876,2776,2783,111.04,111.32,8,112,evidence/video_02_0518_class17_0111.0s.jpg
+519,38,Di ben phai,0.9325,2783,2783,111.32,111.32,1,40,evidence/video_02_0519_class38_0111.3s.jpg
+520,38,Di ben phai,0.9986,2785,2792,111.4,111.68,8,252,evidence/video_02_0520_class38_0111.4s.jpg
+521,38,Di ben phai,0.9069,2785,2785,111.4,111.4,1,42,evidence/video_02_0521_class38_0111.4s.jpg
+522,38,Di ben phai,0.9863,2786,2787,111.44,111.48,2,50,evidence/video_02_0522_class38_0111.4s.jpg
+523,38,Di ben phai,0.9997,2794,2794,111.76,111.76,1,94,evidence/video_02_0523_class38_0111.8s.jpg
+524,35,Chi di thang,0.9486,2794,2799,111.76,111.96,3,224,evidence/video_02_0524_class35_0111.8s.jpg
+525,35,Chi di thang,0.9574,2805,2817,112.2,112.68,4,112,evidence/video_02_0525_class35_0112.2s.jpg
+526,13,Nhuong duong,0.9969,2816,2823,112.64,112.92,3,91,evidence/video_02_0526_class13_0112.6s.jpg
+527,38,Di ben phai,0.9305,2816,2817,112.64,112.68,2,72,evidence/video_02_0527_class38_0112.6s.jpg
+528,13,Nhuong duong,0.9517,2820,2820,112.8,112.8,1,49,evidence/video_02_0528_class13_0112.8s.jpg
+529,35,Chi di thang,0.9815,2823,2823,112.92,112.92,1,183,evidence/video_02_0529_class35_0112.9s.jpg
+530,38,Di ben phai,0.9663,2829,2830,113.16,113.2,2,62,evidence/video_02_0530_class38_0113.2s.jpg
+531,35,Chi di thang,0.9183,2833,2833,113.32,113.32,1,145,evidence/video_02_0531_class35_0113.3s.jpg
+532,38,Di ben phai,0.9126,2836,2841,113.44,113.64,3,50,evidence/video_02_0532_class38_0113.4s.jpg
+533,35,Chi di thang,0.9606,2846,2846,113.84,113.84,1,100,evidence/video_02_0533_class35_0113.8s.jpg
+534,35,Chi di thang,0.9523,2855,2855,114.2,114.2,1,131,evidence/video_02_0534_class35_0114.2s.jpg
+535,38,Di ben phai,0.9094,2855,2867,114.2,114.68,5,72,evidence/video_02_0535_class38_0114.2s.jpg
+536,38,Di ben phai,0.9547,2876,2877,115.04,115.08,2,63,evidence/video_02_0536_class38_0115.0s.jpg
+537,38,Di ben phai,0.9456,2877,2877,115.08,115.08,1,64,evidence/video_02_0537_class38_0115.1s.jpg
+538,35,Chi di thang,0.9435,2889,2914,115.56,116.56,14,174,evidence/video_02_0538_class35_0115.6s.jpg
+539,38,Di ben phai,0.9906,2893,2894,115.72,115.76,2,52,evidence/video_02_0539_class38_0115.7s.jpg
+540,38,Di ben phai,0.9972,2893,2894,115.72,115.76,2,47,evidence/video_02_0540_class38_0115.7s.jpg
+541,13,Nhuong duong,0.9678,2895,2899,115.8,115.96,3,376,evidence/video_02_0541_class13_0115.8s.jpg
+542,38,Di ben phai,0.9978,2906,2906,116.24,116.24,1,48,evidence/video_02_0542_class38_0116.2s.jpg
+543,13,Nhuong duong,0.9793,2917,2918,116.68,116.72,2,376,evidence/video_02_0543_class13_0116.7s.jpg
+544,38,Di ben phai,0.9803,2918,2919,116.72,116.76,2,44,evidence/video_02_0544_class38_0116.7s.jpg
+545,35,Chi di thang,0.961,2924,2925,116.96,117.0,2,144,evidence/video_02_0545_class35_0117.0s.jpg
+546,38,Di ben phai,0.9046,2928,2928,117.12,117.12,1,106,evidence/video_02_0546_class38_0117.1s.jpg
+547,13,Nhuong duong,0.9724,2933,2939,117.32,117.56,7,84,evidence/video_02_0547_class13_0117.3s.jpg
+548,13,Nhuong duong,0.9217,2934,2934,117.36,117.36,1,298,evidence/video_02_0548_class13_0117.4s.jpg
+549,38,Di ben phai,0.9018,2939,2939,117.56,117.56,1,76,evidence/video_02_0549_class38_0117.6s.jpg
+550,13,Nhuong duong,0.9318,2942,2943,117.68,117.72,2,143,evidence/video_02_0550_class13_0117.7s.jpg
+551,13,Nhuong duong,0.9751,2948,2948,117.92,117.92,1,288,evidence/video_02_0551_class13_0117.9s.jpg
+552,38,Di ben phai,0.9118,2951,2962,118.04,118.48,3,71,evidence/video_02_0552_class38_0118.0s.jpg
+553,13,Nhuong duong,0.9752,2983,2999,119.32,119.96,13,88,evidence/video_02_0553_class13_0119.3s.jpg
+554,38,Di ben phai,0.9236,2989,2989,119.56,119.56,1,82,evidence/video_02_0554_class38_0119.6s.jpg
+555,38,Di ben phai,0.9867,3015,3019,120.6,120.76,5,73,evidence/video_02_0555_class38_0120.6s.jpg
+556,13,Nhuong duong,0.9854,3036,3042,121.44,121.68,7,125,evidence/video_02_0556_class13_0121.4s.jpg
+557,38,Di ben phai,0.9935,3037,3046,121.48,121.84,3,122,evidence/video_02_0557_class38_0121.5s.jpg
+558,38,Di ben phai,0.9839,3050,3071,122.0,122.84,8,90,evidence/video_02_0558_class38_0122.0s.jpg
+559,13,Nhuong duong,0.9709,3085,3095,123.4,123.8,8,116,evidence/video_02_0559_class13_0123.4s.jpg
+560,38,Di ben phai,0.9998,3105,3111,124.2,124.44,5,101,evidence/video_02_0560_class38_0124.2s.jpg
+561,13,Nhuong duong,0.9941,3106,3136,124.24,125.44,24,138,evidence/video_02_0561_class13_0124.2s.jpg
+562,38,Di ben phai,0.9939,3107,3107,124.28,124.28,1,79,evidence/video_02_0562_class38_0124.3s.jpg
+563,38,Di ben phai,0.9921,3110,3111,124.4,124.44,2,56,evidence/video_02_0563_class38_0124.4s.jpg
+564,38,Di ben phai,0.9957,3112,3112,124.48,124.48,1,109,evidence/video_02_0564_class38_0124.5s.jpg
+565,38,Di ben phai,0.956,3128,3131,125.12,125.24,4,83,evidence/video_02_0565_class38_0125.1s.jpg
+566,35,Chi di thang,0.9746,3133,3133,125.32,125.32,1,42,evidence/video_02_0566_class35_0125.3s.jpg
+567,35,Chi di thang,0.9938,3145,3147,125.8,125.88,3,50,evidence/video_02_0567_class35_0125.8s.jpg
+568,38,Di ben phai,0.9767,3167,3167,126.68,126.68,1,52,evidence/video_02_0568_class38_0126.7s.jpg
+569,38,Di ben phai,0.9391,3168,3168,126.72,126.72,1,48,evidence/video_02_0569_class38_0126.7s.jpg
+570,38,Di ben phai,0.9407,3171,3173,126.84,126.92,2,108,evidence/video_02_0570_class38_0126.8s.jpg
+571,38,Di ben phai,0.9182,3174,3174,126.96,126.96,1,46,evidence/video_02_0571_class38_0127.0s.jpg
+572,35,Chi di thang,0.9855,3175,3176,127.0,127.04,2,62,evidence/video_02_0572_class35_0127.0s.jpg
+573,38,Di ben phai,0.9025,3178,3178,127.12,127.12,1,105,evidence/video_02_0573_class38_0127.1s.jpg
+574,38,Di ben phai,0.9621,3184,3187,127.36,127.48,3,106,evidence/video_02_0574_class38_0127.4s.jpg
+575,38,Di ben phai,0.9056,3184,3184,127.36,127.36,1,77,evidence/video_02_0575_class38_0127.4s.jpg
+576,38,Di ben phai,0.9516,3185,3185,127.4,127.4,1,66,evidence/video_02_0576_class38_0127.4s.jpg
+577,38,Di ben phai,0.9978,3194,3194,127.76,127.76,1,55,evidence/video_02_0577_class38_0127.8s.jpg
+578,38,Di ben phai,0.9903,3194,3194,127.76,127.76,1,47,evidence/video_02_0578_class38_0127.8s.jpg
+579,38,Di ben phai,0.9266,3194,3194,127.76,127.76,1,138,evidence/video_02_0579_class38_0127.8s.jpg
+580,38,Di ben phai,0.9093,3195,3202,127.8,128.08,6,66,evidence/video_02_0580_class38_0127.8s.jpg
+581,38,Di ben phai,0.9028,3195,3196,127.8,127.84,2,58,evidence/video_02_0581_class38_0127.8s.jpg
+582,38,Di ben phai,0.9999,3202,3210,128.08,128.4,3,115,evidence/video_02_0582_class38_0128.1s.jpg
+583,38,Di ben phai,0.9971,3203,3208,128.12,128.32,4,128,evidence/video_02_0583_class38_0128.1s.jpg
+584,38,Di ben phai,0.9989,3203,3211,128.12,128.44,4,134,evidence/video_02_0584_class38_0128.1s.jpg
+585,38,Di ben phai,0.9996,3206,3206,128.24,128.24,1,71,evidence/video_02_0585_class38_0128.2s.jpg
+586,38,Di ben phai,0.994,3206,3206,128.24,128.24,1,84,evidence/video_02_0586_class38_0128.2s.jpg
+587,38,Di ben phai,0.9847,3206,3210,128.24,128.4,3,151,evidence/video_02_0587_class38_0128.2s.jpg
+588,38,Di ben phai,0.9983,3208,3208,128.32,128.32,1,59,evidence/video_02_0588_class38_0128.3s.jpg
+589,38,Di ben phai,0.9828,3208,3212,128.32,128.48,2,54,evidence/video_02_0589_class38_0128.3s.jpg
+590,38,Di ben phai,0.9986,3209,3210,128.36,128.4,2,65,evidence/video_02_0590_class38_0128.4s.jpg
+591,38,Di ben phai,0.9969,3209,3211,128.36,128.44,2,85,evidence/video_02_0591_class38_0128.4s.jpg
+592,38,Di ben phai,0.9886,3213,3213,128.52,128.52,1,45,evidence/video_02_0592_class38_0128.5s.jpg
+593,35,Chi di thang,0.9853,3244,3244,129.76,129.76,1,115,evidence/video_02_0593_class35_0129.8s.jpg
+594,1,Toc do 30,0.9875,3247,3265,129.88,130.6,11,66,evidence/video_02_0594_class01_0129.9s.jpg
+595,18,Nguy hiem khac,0.9865,3263,3263,130.52,130.52,1,43,evidence/video_02_0595_class18_0130.5s.jpg
+596,17,Cam di nguoc chieu,0.9423,3263,3299,130.52,131.96,35,438,evidence/video_02_0596_class17_0130.5s.jpg
+597,1,Toc do 30,0.9295,3265,3265,130.6,130.6,1,69,evidence/video_02_0597_class01_0130.6s.jpg
+598,18,Nguy hiem khac,0.9865,3269,3270,130.76,130.8,2,72,evidence/video_02_0598_class18_0130.8s.jpg
+599,17,Cam di nguoc chieu,0.9818,3276,3282,131.04,131.28,7,65,evidence/video_02_0599_class17_0131.0s.jpg
+600,17,Cam di nguoc chieu,0.9045,3289,3289,131.56,131.56,1,48,evidence/video_02_0600_class17_0131.6s.jpg
+601,38,Di ben phai,0.9215,3290,3290,131.6,131.6,1,58,evidence/video_02_0601_class38_0131.6s.jpg
+602,38,Di ben phai,0.9355,3291,3293,131.64,131.72,3,192,evidence/video_02_0602_class38_0131.6s.jpg
+603,17,Cam di nguoc chieu,0.9749,3295,3302,131.8,132.08,7,80,evidence/video_02_0603_class17_0131.8s.jpg
+604,17,Cam di nguoc chieu,0.9131,3296,3296,131.84,131.84,1,56,evidence/video_02_0604_class17_0131.8s.jpg
+605,38,Di ben phai,1.0,3297,3301,131.88,132.04,5,62,evidence/video_02_0605_class38_0131.9s.jpg
+606,38,Di ben phai,0.9913,3299,3301,131.96,132.04,3,65,evidence/video_02_0606_class38_0132.0s.jpg
+607,38,Di ben phai,0.9135,3303,3308,132.12,132.32,2,81,evidence/video_02_0607_class38_0132.1s.jpg
+608,13,Nhuong duong,0.9049,3303,3303,132.12,132.12,1,92,evidence/video_02_0608_class13_0132.1s.jpg
+609,17,Cam di nguoc chieu,0.9614,3305,3305,132.2,132.2,1,102,evidence/video_02_0609_class17_0132.2s.jpg
+610,33,Re phai phia truoc,1.0,3307,3307,132.28,132.28,1,123,evidence/video_02_0610_class33_0132.3s.jpg
+611,17,Cam di nguoc chieu,0.9426,3314,3314,132.56,132.56,1,54,evidence/video_02_0611_class17_0132.6s.jpg
+612,18,Nguy hiem khac,0.9088,3315,3317,132.6,132.68,2,74,evidence/video_02_0612_class18_0132.6s.jpg
+613,17,Cam di nguoc chieu,0.9714,3315,3315,132.6,132.6,1,65,evidence/video_02_0613_class17_0132.6s.jpg
+614,17,Cam di nguoc chieu,0.9104,3319,3319,132.76,132.76,1,48,evidence/video_02_0614_class17_0132.8s.jpg
+615,17,Cam di nguoc chieu,0.9179,3320,3321,132.8,132.84,2,193,evidence/video_02_0615_class17_0132.8s.jpg
+616,17,Cam di nguoc chieu,0.9163,3320,3320,132.8,132.8,1,81,evidence/video_02_0616_class17_0132.8s.jpg
+617,17,Cam di nguoc chieu,0.9262,3321,3321,132.84,132.84,1,62,evidence/video_02_0617_class17_0132.8s.jpg
+618,13,Nhuong duong,0.9976,3327,3340,133.08,133.6,9,232,evidence/video_02_0618_class13_0133.1s.jpg
+619,18,Nguy hiem khac,0.9767,3332,3345,133.28,133.8,10,202,evidence/video_02_0619_class18_0133.3s.jpg
+620,13,Nhuong duong,0.9983,3333,3333,133.32,133.32,1,182,evidence/video_02_0620_class13_0133.3s.jpg
+621,13,Nhuong duong,0.9108,3335,3342,133.4,133.68,3,123,evidence/video_02_0621_class13_0133.4s.jpg
+622,17,Cam di nguoc chieu,0.997,3344,3348,133.76,133.92,2,63,evidence/video_02_0622_class17_0133.8s.jpg
+623,18,Nguy hiem khac,0.9363,3344,3346,133.76,133.84,3,157,evidence/video_02_0623_class18_0133.8s.jpg
+624,13,Nhuong duong,0.9358,3348,3351,133.92,134.04,3,94,evidence/video_02_0624_class13_0133.9s.jpg
+625,13,Nhuong duong,0.9238,3349,3370,133.96,134.8,12,93,evidence/video_02_0625_class13_0134.0s.jpg
+626,13,Nhuong duong,0.9353,3355,3370,134.2,134.8,6,162,evidence/video_02_0626_class13_0134.2s.jpg
+627,17,Cam di nguoc chieu,0.9349,3359,3359,134.36,134.36,1,97,evidence/video_02_0627_class17_0134.4s.jpg
+628,17,Cam di nguoc chieu,0.9833,3360,3360,134.4,134.4,1,126,evidence/video_02_0628_class17_0134.4s.jpg
+629,17,Cam di nguoc chieu,0.9465,3363,3381,134.52,135.24,6,386,evidence/video_02_0629_class17_0134.5s.jpg
+630,17,Cam di nguoc chieu,0.9441,3368,3372,134.72,134.88,2,122,evidence/video_02_0630_class17_0134.7s.jpg
+631,17,Cam di nguoc chieu,0.9552,3372,3386,134.88,135.44,7,66,evidence/video_02_0631_class17_0134.9s.jpg
+632,17,Cam di nguoc chieu,0.9139,3374,3374,134.96,134.96,1,216,evidence/video_02_0632_class17_0135.0s.jpg
+633,17,Cam di nguoc chieu,0.9426,3376,3381,135.04,135.24,5,100,evidence/video_02_0633_class17_0135.0s.jpg
+634,38,Di ben phai,0.9604,3379,3379,135.16,135.16,1,64,evidence/video_02_0634_class38_0135.2s.jpg
+635,17,Cam di nguoc chieu,0.9145,3379,3379,135.16,135.16,1,104,evidence/video_02_0635_class17_0135.2s.jpg
+636,13,Nhuong duong,0.906,3384,3395,135.36,135.8,8,306,evidence/video_02_0636_class13_0135.4s.jpg
+637,38,Di ben phai,0.9975,3391,3392,135.64,135.68,2,70,evidence/video_02_0637_class38_0135.6s.jpg
+638,35,Chi di thang,0.9633,3394,3402,135.76,136.08,2,71,evidence/video_02_0638_class35_0135.8s.jpg
+639,14,STOP,0.9181,3397,3397,135.88,135.88,1,107,evidence/video_02_0639_class14_0135.9s.jpg
+640,17,Cam di nguoc chieu,0.9043,3397,3399,135.88,135.96,2,98,evidence/video_02_0640_class17_0135.9s.jpg
+641,13,Nhuong duong,0.9743,3398,3400,135.92,136.0,3,66,evidence/video_02_0641_class13_0135.9s.jpg
+642,5,Toc do 80,0.9772,3412,3419,136.48,136.76,8,342,evidence/video_02_0642_class05_0136.5s.jpg
+643,13,Nhuong duong,0.906,3418,3454,136.72,138.16,27,249,evidence/video_02_0643_class13_0136.7s.jpg
+644,18,Nguy hiem khac,0.9638,3418,3449,136.72,137.96,13,138,evidence/video_02_0644_class18_0136.7s.jpg
+645,5,Toc do 80,0.9114,3421,3423,136.84,136.92,3,432,evidence/video_02_0645_class05_0136.8s.jpg
+646,35,Chi di thang,0.9491,3426,3429,137.04,137.16,3,56,evidence/video_02_0646_class35_0137.0s.jpg
+647,17,Cam di nguoc chieu,0.9322,3428,3430,137.12,137.2,2,258,evidence/video_02_0647_class17_0137.1s.jpg
+648,13,Nhuong duong,0.9708,3432,3432,137.28,137.28,1,64,evidence/video_02_0648_class13_0137.3s.jpg
+649,35,Chi di thang,0.9614,3436,3436,137.44,137.44,1,156,evidence/video_02_0649_class35_0137.4s.jpg
+650,13,Nhuong duong,0.9666,3438,3438,137.52,137.52,1,73,evidence/video_02_0650_class13_0137.5s.jpg
+651,35,Chi di thang,0.9191,3442,3452,137.68,138.08,4,75,evidence/video_02_0651_class35_0137.7s.jpg
+652,35,Chi di thang,0.995,3449,3495,137.96,139.8,39,652,evidence/video_02_0652_class35_0138.0s.jpg
+653,17,Cam di nguoc chieu,0.9455,3455,3455,138.2,138.2,1,68,evidence/video_02_0653_class17_0138.2s.jpg
+654,31,Thu hoang,0.9358,3456,3456,138.24,138.24,1,64,evidence/video_02_0654_class31_0138.2s.jpg
+655,17,Cam di nguoc chieu,0.9833,3462,3466,138.48,138.64,4,254,evidence/video_02_0655_class17_0138.5s.jpg
+656,17,Cam di nguoc chieu,0.9426,3469,3469,138.76,138.76,1,82,evidence/video_02_0656_class17_0138.8s.jpg
+657,38,Di ben phai,0.9925,3472,3474,138.88,138.96,3,86,evidence/video_02_0657_class38_0138.9s.jpg
+658,35,Chi di thang,0.9876,3472,3530,138.88,141.2,40,168,evidence/video_02_0658_class35_0138.9s.jpg
+659,38,Di ben phai,0.9979,3473,3473,138.92,138.92,1,52,evidence/video_02_0659_class38_0138.9s.jpg
+660,13,Nhuong duong,0.92,3474,3474,138.96,138.96,1,114,evidence/video_02_0660_class13_0139.0s.jpg
+661,13,Nhuong duong,0.9768,3478,3478,139.12,139.12,1,121,evidence/video_02_0661_class13_0139.1s.jpg
+662,17,Cam di nguoc chieu,0.9422,3482,3486,139.28,139.44,3,252,evidence/video_02_0662_class17_0139.3s.jpg
+663,38,Di ben phai,0.9498,3485,3485,139.4,139.4,1,194,evidence/video_02_0663_class38_0139.4s.jpg
+664,38,Di ben phai,0.9813,3492,3492,139.68,139.68,1,80,evidence/video_02_0664_class38_0139.7s.jpg
+665,38,Di ben phai,0.9287,3492,3509,139.68,140.36,7,124,evidence/video_02_0665_class38_0139.7s.jpg
+666,17,Cam di nguoc chieu,0.9826,3498,3510,139.92,140.4,7,120,evidence/video_02_0666_class17_0139.9s.jpg
+667,38,Di ben phai,0.9978,3504,3508,140.16,140.32,4,64,evidence/video_02_0667_class38_0140.2s.jpg
+668,38,Di ben phai,0.9735,3506,3507,140.24,140.28,2,54,evidence/video_02_0668_class38_0140.2s.jpg
+669,25,Cong truong,0.9108,3511,3517,140.44,140.68,2,82,evidence/video_02_0669_class25_0140.4s.jpg
+670,38,Di ben phai,0.9302,3511,3511,140.44,140.44,1,250,evidence/video_02_0670_class38_0140.4s.jpg
+671,38,Di ben phai,0.9389,3512,3512,140.48,140.48,1,88,evidence/video_02_0671_class38_0140.5s.jpg
+672,38,Di ben phai,0.9468,3514,3514,140.56,140.56,1,44,evidence/video_02_0672_class38_0140.6s.jpg
+673,38,Di ben phai,0.992,3516,3516,140.64,140.64,1,63,evidence/video_02_0673_class38_0140.6s.jpg
+674,13,Nhuong duong,0.9232,3517,3517,140.68,140.68,1,44,evidence/video_02_0674_class13_0140.7s.jpg
+675,13,Nhuong duong,0.9459,3519,3519,140.76,140.76,1,96,evidence/video_02_0675_class13_0140.8s.jpg
+676,38,Di ben phai,0.9988,3522,3528,140.88,141.12,7,76,evidence/video_02_0676_class38_0140.9s.jpg
+677,13,Nhuong duong,0.9455,3538,3540,141.52,141.6,3,438,evidence/video_02_0677_class13_0141.5s.jpg
+678,38,Di ben phai,0.9706,3539,3539,141.56,141.56,1,77,evidence/video_02_0678_class38_0141.6s.jpg
+679,38,Di ben phai,0.9792,3540,3547,141.6,141.88,2,131,evidence/video_02_0679_class38_0141.6s.jpg
+680,13,Nhuong duong,0.9022,3541,3542,141.64,141.68,2,77,evidence/video_02_0680_class13_0141.6s.jpg
+681,38,Di ben phai,0.9542,3543,3543,141.72,141.72,1,45,evidence/video_02_0681_class38_0141.7s.jpg
+682,17,Cam di nguoc chieu,0.9148,3543,3543,141.72,141.72,1,74,evidence/video_02_0682_class17_0141.7s.jpg
+683,13,Nhuong duong,0.9129,3544,3554,141.76,142.16,5,148,evidence/video_02_0683_class13_0141.8s.jpg
+684,33,Re phai phia truoc,0.936,3545,3545,141.8,141.8,1,56,evidence/video_02_0684_class33_0141.8s.jpg
+685,13,Nhuong duong,0.9598,3546,3546,141.84,141.84,1,94,evidence/video_02_0685_class13_0141.8s.jpg
+686,38,Di ben phai,0.9405,3546,3546,141.84,141.84,1,197,evidence/video_02_0686_class38_0141.8s.jpg
+687,13,Nhuong duong,0.9396,3546,3546,141.84,141.84,1,112,evidence/video_02_0687_class13_0141.8s.jpg
+688,38,Di ben phai,0.9484,3548,3548,141.92,141.92,1,86,evidence/video_02_0688_class38_0141.9s.jpg
+689,17,Cam di nguoc chieu,0.9417,3549,3552,141.96,142.08,2,89,evidence/video_02_0689_class17_0142.0s.jpg
+690,13,Nhuong duong,0.9104,3549,3549,141.96,141.96,1,118,evidence/video_02_0690_class13_0142.0s.jpg
+691,13,Nhuong duong,0.9879,3550,3550,142.0,142.0,1,74,evidence/video_02_0691_class13_0142.0s.jpg
+692,17,Cam di nguoc chieu,0.9449,3550,3550,142.0,142.0,1,192,evidence/video_02_0692_class17_0142.0s.jpg
+693,38,Di ben phai,0.9433,3551,3551,142.04,142.04,1,242,evidence/video_02_0693_class38_0142.0s.jpg
+694,17,Cam di nguoc chieu,0.9987,3553,3553,142.12,142.12,1,60,evidence/video_02_0694_class17_0142.1s.jpg
+695,17,Cam di nguoc chieu,0.9878,3555,3555,142.2,142.2,1,52,evidence/video_02_0695_class17_0142.2s.jpg
+696,38,Di ben phai,0.9926,3556,3556,142.24,142.24,1,235,evidence/video_02_0696_class38_0142.2s.jpg
+697,17,Cam di nguoc chieu,0.9028,3557,3571,142.28,142.84,11,102,evidence/video_02_0697_class17_0142.3s.jpg
+698,38,Di ben phai,0.953,3558,3558,142.32,142.32,1,64,evidence/video_02_0698_class38_0142.3s.jpg
+699,17,Cam di nguoc chieu,0.9113,3558,3558,142.32,142.32,1,87,evidence/video_02_0699_class17_0142.3s.jpg
+700,38,Di ben phai,0.9938,3559,3560,142.36,142.4,2,191,evidence/video_02_0700_class38_0142.4s.jpg
+701,17,Cam di nguoc chieu,0.9784,3561,3564,142.44,142.56,2,77,evidence/video_02_0701_class17_0142.4s.jpg
+702,17,Cam di nguoc chieu,0.9104,3561,3561,142.44,142.44,1,94,evidence/video_02_0702_class17_0142.4s.jpg
+703,17,Cam di nguoc chieu,0.9637,3563,3564,142.52,142.56,2,91,evidence/video_02_0703_class17_0142.5s.jpg
+704,17,Cam di nguoc chieu,0.9226,3564,3564,142.56,142.56,1,96,evidence/video_02_0704_class17_0142.6s.jpg
+705,17,Cam di nguoc chieu,0.9336,3565,3565,142.6,142.6,1,202,evidence/video_02_0705_class17_0142.6s.jpg
+706,17,Cam di nguoc chieu,0.9944,3569,3569,142.76,142.76,1,62,evidence/video_02_0706_class17_0142.8s.jpg
+707,17,Cam di nguoc chieu,0.9342,3569,3580,142.76,143.2,8,196,evidence/video_02_0707_class17_0142.8s.jpg
+708,17,Cam di nguoc chieu,0.9623,3574,3574,142.96,142.96,1,116,evidence/video_02_0708_class17_0143.0s.jpg
+709,17,Cam di nguoc chieu,0.9013,3575,3575,143.0,143.0,1,68,evidence/video_02_0709_class17_0143.0s.jpg
+710,17,Cam di nguoc chieu,0.9655,3576,3582,143.04,143.28,2,128,evidence/video_02_0710_class17_0143.0s.jpg
+711,17,Cam di nguoc chieu,0.9463,3577,3577,143.08,143.08,1,154,evidence/video_02_0711_class17_0143.1s.jpg
+712,17,Cam di nguoc chieu,0.9163,3577,3577,143.08,143.08,1,128,evidence/video_02_0712_class17_0143.1s.jpg
+713,17,Cam di nguoc chieu,0.993,3579,3579,143.16,143.16,1,38,evidence/video_02_0713_class17_0143.2s.jpg
+714,17,Cam di nguoc chieu,0.9663,3579,3579,143.16,143.16,1,78,evidence/video_02_0714_class17_0143.2s.jpg
+715,17,Cam di nguoc chieu,0.9822,3581,3581,143.24,143.24,1,58,evidence/video_02_0715_class17_0143.2s.jpg
+716,17,Cam di nguoc chieu,0.9762,3581,3581,143.24,143.24,1,50,evidence/video_02_0716_class17_0143.2s.jpg
+717,17,Cam di nguoc chieu,0.9275,3581,3581,143.24,143.24,1,86,evidence/video_02_0717_class17_0143.2s.jpg
+718,17,Cam di nguoc chieu,0.9998,3582,3582,143.28,143.28,1,50,evidence/video_02_0718_class17_0143.3s.jpg
+719,17,Cam di nguoc chieu,0.9895,3582,3582,143.28,143.28,1,74,evidence/video_02_0719_class17_0143.3s.jpg
+720,17,Cam di nguoc chieu,0.9871,3582,3582,143.28,143.28,1,48,evidence/video_02_0720_class17_0143.3s.jpg
+721,17,Cam di nguoc chieu,0.998,3600,3600,144.0,144.0,1,58,evidence/video_02_0721_class17_0144.0s.jpg
+722,17,Cam di nguoc chieu,0.9992,3603,3603,144.12,144.12,1,58,evidence/video_02_0722_class17_0144.1s.jpg
+723,17,Cam di nguoc chieu,0.9928,3608,3608,144.32,144.32,1,66,evidence/video_02_0723_class17_0144.3s.jpg
+724,17,Cam di nguoc chieu,0.9635,3610,3624,144.4,144.96,12,62,evidence/video_02_0724_class17_0144.4s.jpg
+725,17,Cam di nguoc chieu,0.9983,3619,3619,144.76,144.76,1,58,evidence/video_02_0725_class17_0144.8s.jpg
+726,13,Nhuong duong,0.9161,3633,3633,145.32,145.32,1,106,evidence/video_02_0726_class13_0145.3s.jpg
+727,13,Nhuong duong,0.9186,3638,3638,145.52,145.52,1,54,evidence/video_02_0727_class13_0145.5s.jpg
+728,38,Di ben phai,0.9274,3639,3641,145.56,145.64,2,155,evidence/video_02_0728_class38_0145.6s.jpg
+729,17,Cam di nguoc chieu,0.9582,3644,3644,145.76,145.76,1,66,evidence/video_02_0729_class17_0145.8s.jpg
+730,17,Cam di nguoc chieu,0.9555,3646,3658,145.84,146.32,5,112,evidence/video_02_0730_class17_0145.8s.jpg
+731,35,Chi di thang,0.9487,3650,3652,146.0,146.08,2,115,evidence/video_02_0731_class35_0146.0s.jpg
+732,38,Di ben phai,0.9232,3651,3653,146.04,146.12,3,66,evidence/video_02_0732_class38_0146.0s.jpg
+733,38,Di ben phai,0.9549,3652,3652,146.08,146.08,1,59,evidence/video_02_0733_class38_0146.1s.jpg
+734,5,Toc do 80,0.9015,3652,3653,146.08,146.12,2,62,evidence/video_02_0734_class05_0146.1s.jpg
+735,38,Di ben phai,0.9034,3654,3658,146.16,146.32,4,112,evidence/video_02_0735_class38_0146.2s.jpg
+736,17,Cam di nguoc chieu,0.9354,3658,3670,146.32,146.8,8,200,evidence/video_02_0736_class17_0146.3s.jpg
+737,38,Di ben phai,0.9036,3660,3660,146.4,146.4,1,64,evidence/video_02_0737_class38_0146.4s.jpg
+738,17,Cam di nguoc chieu,0.9781,3662,3662,146.48,146.48,1,59,evidence/video_02_0738_class17_0146.5s.jpg
+739,38,Di ben phai,0.9523,3665,3665,146.6,146.6,1,145,evidence/video_02_0739_class38_0146.6s.jpg
+740,17,Cam di nguoc chieu,0.9782,3668,3678,146.72,147.12,5,120,evidence/video_02_0740_class17_0146.7s.jpg
+741,17,Cam di nguoc chieu,0.9507,3669,3669,146.76,146.76,1,83,evidence/video_02_0741_class17_0146.8s.jpg
+742,38,Di ben phai,0.9526,3672,3675,146.88,147.0,2,85,evidence/video_02_0742_class38_0146.9s.jpg
+743,17,Cam di nguoc chieu,0.9031,3679,3679,147.16,147.16,1,210,evidence/video_02_0743_class17_0147.2s.jpg
+744,17,Cam di nguoc chieu,0.9656,3680,3680,147.2,147.2,1,114,evidence/video_02_0744_class17_0147.2s.jpg
+745,38,Di ben phai,0.9873,3681,3691,147.24,147.64,6,177,evidence/video_02_0745_class38_0147.2s.jpg
+746,38,Di ben phai,0.944,3684,3691,147.36,147.64,3,121,evidence/video_02_0746_class38_0147.4s.jpg
+747,38,Di ben phai,0.9086,3685,3687,147.4,147.48,2,118,evidence/video_02_0747_class38_0147.4s.jpg
+748,38,Di ben phai,0.9707,3688,3692,147.52,147.68,4,78,evidence/video_02_0748_class38_0147.5s.jpg
+749,38,Di ben phai,0.9808,3690,3690,147.6,147.6,1,61,evidence/video_02_0749_class38_0147.6s.jpg
+750,17,Cam di nguoc chieu,0.9073,3693,3700,147.72,148.0,3,268,evidence/video_02_0750_class17_0147.7s.jpg
+751,17,Cam di nguoc chieu,0.933,3695,3695,147.8,147.8,1,60,evidence/video_02_0751_class17_0147.8s.jpg
+752,13,Nhuong duong,0.9463,3708,3708,148.32,148.32,1,94,evidence/video_02_0752_class13_0148.3s.jpg
+753,38,Di ben phai,0.9712,3711,3719,148.44,148.76,2,126,evidence/video_02_0753_class38_0148.4s.jpg
+754,38,Di ben phai,0.9798,3718,3719,148.72,148.76,2,101,evidence/video_02_0754_class38_0148.7s.jpg
+755,38,Di ben phai,0.9174,3718,3718,148.72,148.72,1,133,evidence/video_02_0755_class38_0148.7s.jpg
+756,38,Di ben phai,0.9114,3721,3721,148.84,148.84,1,55,evidence/video_02_0756_class38_0148.8s.jpg
+757,38,Di ben phai,0.9958,3723,3723,148.92,148.92,1,48,evidence/video_02_0757_class38_0148.9s.jpg
+758,38,Di ben phai,0.905,3725,3725,149.0,149.0,1,64,evidence/video_02_0758_class38_0149.0s.jpg
+759,38,Di ben phai,0.9974,3726,3726,149.04,149.04,1,68,evidence/video_02_0759_class38_0149.0s.jpg
+760,17,Cam di nguoc chieu,0.9576,3729,3729,149.16,149.16,1,59,evidence/video_02_0760_class17_0149.2s.jpg
+761,17,Cam di nguoc chieu,0.9449,3729,3729,149.16,149.16,1,88,evidence/video_02_0761_class17_0149.2s.jpg
+762,17,Cam di nguoc chieu,0.993,3730,3730,149.2,149.2,1,140,evidence/video_02_0762_class17_0149.2s.jpg
+763,17,Cam di nguoc chieu,0.9734,3731,3731,149.24,149.24,1,61,evidence/video_02_0763_class17_0149.2s.jpg
+764,17,Cam di nguoc chieu,0.9613,3731,3731,149.24,149.24,1,54,evidence/video_02_0764_class17_0149.2s.jpg
+765,17,Cam di nguoc chieu,0.9495,3733,3733,149.32,149.32,1,64,evidence/video_02_0765_class17_0149.3s.jpg
+766,38,Di ben phai,0.9102,3733,3753,149.32,150.12,6,320,evidence/video_02_0766_class38_0149.3s.jpg
+767,38,Di ben phai,0.9749,3734,3734,149.36,149.36,1,62,evidence/video_02_0767_class38_0149.4s.jpg
+768,17,Cam di nguoc chieu,0.9368,3739,3739,149.56,149.56,1,59,evidence/video_02_0768_class17_0149.6s.jpg
+769,17,Cam di nguoc chieu,0.9593,3740,3740,149.6,149.6,1,59,evidence/video_02_0769_class17_0149.6s.jpg
+770,38,Di ben phai,0.997,3746,3746,149.84,149.84,1,82,evidence/video_02_0770_class38_0149.8s.jpg
+771,17,Cam di nguoc chieu,0.9382,3748,3748,149.92,149.92,1,54,evidence/video_02_0771_class17_0149.9s.jpg
+772,14,STOP,0.997,3759,3787,150.36,151.48,14,340,evidence/video_02_0772_class14_0150.4s.jpg
+773,13,Nhuong duong,0.9997,3766,3771,150.64,150.84,6,150,evidence/video_02_0773_class13_0150.6s.jpg
+774,13,Nhuong duong,0.9363,3766,3766,150.64,150.64,1,52,evidence/video_02_0774_class13_0150.6s.jpg
+775,17,Cam di nguoc chieu,0.9598,3767,3767,150.68,150.68,1,184,evidence/video_02_0775_class17_0150.7s.jpg
+776,13,Nhuong duong,0.9336,3768,3768,150.72,150.72,1,80,evidence/video_02_0776_class13_0150.7s.jpg
+777,17,Cam di nguoc chieu,0.9095,3771,3772,150.84,150.88,2,384,evidence/video_02_0777_class17_0150.8s.jpg
+778,38,Di ben phai,0.9585,3773,3775,150.92,151.0,3,218,evidence/video_02_0778_class38_0150.9s.jpg
+779,14,STOP,0.9976,3774,3781,150.96,151.24,8,344,evidence/video_02_0779_class14_0151.0s.jpg
+780,38,Di ben phai,0.9495,3791,3791,151.64,151.64,1,62,evidence/video_02_0780_class38_0151.6s.jpg

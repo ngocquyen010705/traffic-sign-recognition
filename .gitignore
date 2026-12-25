@@ -10,6 +10,7 @@ data/models/*
 !data/models/cnn_fc_open16_best.pt
 !data/models/cnn_video16_best.pt
 !data/models/cnn_video16_lan1.pt
+!data/models/cnn_video16_lan2.pt
 results/day*_log.txt
 data/subset/other.npz
 # video > 100 MB: để trên Drive, không đưa lên GitHub

@@ -1,0 +1,5 @@
+{
+  "_ghi_chu": "Bản TRƯỚC cải tiến: pipeline ảnh tĩnh Ngày 6 áp thẳng lên từng khung, không theo dõi/bỏ phiếu",
+  "model": "fc",
+  "track": {"enabled": false, "min_size_px": 1}
+}

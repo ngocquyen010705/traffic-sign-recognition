@@ -24,7 +24,7 @@ Kết quả trong `outputs/`: `<tên>_annotated.mp4`, `<tên>_detections.csv` (t
 
 ```
 tsr-project/
-├── config/             config.json (bản cuối), baseline.json (trước cải tiến), thu_lan1.json (cải tiến lần 1)
+├── config/             config.json (bản cuối), baseline.json (trước cải tiến), thu_lan1.json, thu_lan2.json (cải tiến lần 1, 2)
 ├── data/
 │   ├── videos/         video_01..03.mp4, src/ (bản gốc 1080p), labels/ (ground truth)
 │   ├── subset/         ảnh GTSRB 15 lớp đã cắt, cách chia train/val/test
@@ -33,7 +33,7 @@ tsr-project/
 │   └── street/         ảnh đường phố
 ├── src/                mã nguồn (bảng bên dưới)
 ├── tests/              pytest, xem TESTING.md
-├── outputs/            kết quả video; baseline/ và thu_lan1/ để so sánh
+├── outputs/            kết quả video; baseline/, thu_lan1/, thu_lan2/ để so sánh
 ├── results/            tables/*.csv, figures/
 ├── report/             bao_cao.docx (theo các mục trong mẫu của giảng viên), mau/, report.docx, qa.docx
 ├── run_video.ps1, run_day1..7.ps1
@@ -44,14 +44,14 @@ tsr-project/
 |---|---|
 | `src/video.py` | đọc config, tìm biển từng khung, theo dõi, bỏ phiếu lớp, xuất MP4/CSV/ảnh bằng chứng |
 | `src/b6_video.py` | cắt ảnh nền khó từ video_01 (`--mine`) và huấn luyện CNN 16 lớp cho video |
-| `src/tune_video.py` | chọn `conf`, `min_hits` trên video_01 và tập val GTSRB |
+| `src/tune_video.py` | chọn cách kết hợp mô hình, `conf`, `min_hits`, `stitch_gap` trên video_01 và tập val GTSRB |
 | `src/refine_labels.py` | nội suy nhãn giữa các khung mốc bằng so khớp mẫu |
 | `src/video_eval.py` | precision, recall, F1 theo sự kiện và theo khung |
 | `src/bench_fps.py` | đo FPS từng cấu hình → `results/tables/video_fps.csv` |
 | `src/make_bao_cao.py` | sinh báo cáo Word → `report/bao_cao.docx` (ghi đè file cũ, sao lưu trước nếu đã sửa tay) |
 
 **Tham số trong `config/config.json`:** `roi` = [trái, trên, phải, dưới] theo tỉ lệ khung hình; `detect` = ngưỡng màu, diện tích,
-`conf`; `extra_passes` = các lượt ngưỡng bổ sung; `track` = `min_hits`, `max_age` (tính theo video 25 FPS), `min_size_px`.
+`conf`; `extra_passes` = các lượt ngưỡng bổ sung; `model` = tên một mô hình hoặc danh sách mô hình 16 lớp để lấy trung bình xác suất; `track` = `min_hits`, `max_age`, `stitch_gap` (tính theo video 25 FPS), `min_size_px`.
 Khóa sai tên hoặc ROI sai sẽ báo lỗi ngay khi nạp.
 
 **Dữ liệu video:** video_01 dùng để phát triển, video_02 và video_03 để kiểm thử. Tác giả Christoph Waghubinger (Lewenstein),

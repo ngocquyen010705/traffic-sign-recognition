@@ -1,0 +1,8 @@
+{
+  "_ghi_chu": "Lần thử 1: ngưỡng chọn CHỈ theo video_01 -> sót hết biển của video_02 (báo cáo mục 5.2). Giữ lại để đối chiếu",
+  "model": "video_lan1",
+  "roi": [0.0, 0.0, 1.0, 0.85],
+  "detect": {"kernel": 1, "join": 1, "equalize_v": false, "s_min": 80, "v_min": 40, "bs_min": 110, "bv_min": 50, "min_area_frac": 0.0, "min_area_px": 50, "conf": 0.9, "aspect": [0.4, 2.0]},
+  "extra_passes": [{"s_min": 110, "bs_min": 140, "join": 0}],
+  "track": {"enabled": true, "min_hits": 3, "max_age": 8, "iou_min": 0.2, "dist_max": 1.0, "size_ratio_max": 1.8, "min_size_px": 14}
+}

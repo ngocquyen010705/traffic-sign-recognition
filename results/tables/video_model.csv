@@ -1,0 +1,2 @@
+model,test15_acc,other_test_rejected,neg_val_rejected,train_s,epochs_run,n_neg_train
+cnn_video16,0.9935,0.9644,0.9817,661.1,20,2669

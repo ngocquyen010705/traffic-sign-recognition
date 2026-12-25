@@ -1,0 +1,18 @@
+﻿event_id,class_name,start_s,end_s,max_size_px,tinh_diem,phat_hien,note,video
+V1-01,Toc do 70,0.0,6.4,91.4,True,True,LED tốc độ 70 bên phải,video_01
+V1-02,Nhuong duong,0.0,3.9,33.6,True,False,"Nhường đường bên phải, 4 s bị cột che",video_01
+V1-03,Nhuong duong,0.0,0.32,22.0,True,True,"Nhường đường bên trái, vừa vào khung đã khuất",video_01
+V1-04,STOP,1.0,8.9,44.4,True,True,STOP nhỏ bên phải,video_01
+V1-05,Toc do 30,5.0,9.4,34.8,True,True,Tốc độ 30 trên biển Grünburg,video_01
+V1-06,Toc do 70,10.0,12.3,41.2,True,True,LED tốc độ 70 ở cửa hầm,video_01
+V1-07,Toc do 70,18.9,20.3,95.5,True,True,LED tốc độ 70 bị tối (chụp lệch pha quét LED),video_01
+V1-08,Nhuong duong,125.0,133.0,90.0,True,True,Nhường đường trên cột đèn,video_01
+V1-09,Di ben phai,162.0,166.1,24.0,True,False,Đi bên phải trên đảo (trái),video_01
+V1-10,Di ben phai,163.0,166.1,26.8,True,False,"Đi bên phải trên đảo (giữa), bị nghiêng",video_01
+V2-01,Nhuong duong,25.0,27.5,71.3,True,False,Nhường đường nhìn nghiêng,video_02
+V2-02,Di ben phai,44.0,53.0,84.0,True,False,Đi bên phải trên đảo giao thông,video_02
+V2-03,Nhuong duong,92.6,94.5,52.5,True,False,Nhường đường lối vào bãi xe,video_02
+V2-04,Cong truong,92.0,102.0,180.0,True,False,Công trường,video_02
+V3-01,Nguy hiem khac,15.0,20.3,112.6,True,True,Nguy hiểm khác (Linksabbieger),video_03
+V3-02,Nhuong duong,23.0,27.3,33.8,True,True,Nhường đường trên sườn dốc trái,video_03
+V3-03,Toc do 70,54.0,55.4,12.0,False,False,"Tốc độ 70 ở xa (≈12 px, không tính vào điểm chính)",video_03

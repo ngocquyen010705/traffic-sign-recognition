@@ -1,0 +1,12 @@
+{
+  "_ghi_chu": "Bản cuối (cải tiến lần 3). Mọi giá trị chọn trên video_01 + GTSRB val (tune_video.py); video_02, video_03 chỉ dùng để đánh giá",
+  "_don_vi": "min_hits, max_age, stitch_gap tính theo khung của video 25 FPS; video FPS khác được quy đổi theo thời gian",
+  "model": ["video_lan1", "video"],
+  "roi": [0.0, 0.0, 1.0, 0.85],
+  "detect": {"kernel": 1, "join": 1, "equalize_v": false, "s_min": 80, "v_min": 40, "bs_min": 110, "bv_min": 50, "min_area_frac": 0.0, "min_area_px": 50, "conf": 0.6, "aspect": [0.4, 2.0]},
+  "extra_passes": [
+    {"s_min": 50, "v_min": 20, "bs_min": 70, "bv_min": 25, "join": 2},
+    {"s_min": 110, "bs_min": 140, "join": 0}
+  ],
+  "track": {"enabled": true, "min_hits": 8, "max_age": 8, "stitch_gap": 25, "iou_min": 0.2, "dist_max": 1.0, "size_ratio_max": 1.8, "min_size_px": 14}
+}

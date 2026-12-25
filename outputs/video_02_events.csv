@@ -1,0 +1,9 @@
+﻿track_id,class_id,class_name,score,first_frame,last_frame,start_s,end_s,n_hits,max_size_px,evidence
+2265,38,Di ben phai,0.6104,568,572,22.72,22.88,12,89,evidence/video_02_2265_class38_0022.7s.jpg
+2590,13,Nhuong duong,0.8106,665,688,26.6,27.52,27,80,evidence/video_02_2590_class13_0026.6s.jpg
+4091,38,Di ben phai,0.6222,1122,1124,44.88,44.96,15,20,evidence/video_02_4091_class38_0044.9s.jpg
+4434,38,Di ben phai,0.7079,1234,1242,49.36,49.68,16,29,evidence/video_02_4434_class38_0049.4s.jpg
+4417,38,Di ben phai,0.6118,1314,1327,52.56,53.08,101,120,evidence/video_02_4417_class38_0052.6s.jpg
+4590,5,Toc do 80,0.6031,1372,1379,54.88,55.16,92,144,evidence/video_02_4590_class05_0054.9s.jpg
+5595,13,Nhuong duong,0.601,1664,1665,66.56,66.6,10,20,evidence/video_02_5595_class13_0066.6s.jpg
+9498,35,Chi di thang,0.9739,2468,2538,98.72,101.52,78,21,evidence/video_02_9498_class35_0098.7s.jpg
