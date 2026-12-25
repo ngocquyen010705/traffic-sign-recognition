@@ -1,6 +1,6 @@
-"""Sinh báo cáo Word theo các mục trong mẫu của giảng viên -> report/bao_cao.docx. Mọi con số đọc từ CSV/JSON do script sinh ra.
+"""Sinh báo cáo Word theo các mục trong mẫu của giảng viên -> report/bao_cao.docx (bao_cao_nop.docx nếu có thông tin cá nhân). Mọi con số đọc từ CSV/JSON do script sinh ra.
 
-Phần nhóm phải tự điền (thành viên, MSSV, link, đóng góp, xác nhận rà soát nhãn) được tô vàng, script không tự bịa.
+Thông tin trên bìa và phần phân công đọc từ report/thong_tin.json (không đưa lên git vì có thông tin cá nhân); thiếu file thì để trống.
 
 Chạy:
     python src/make_bao_cao.py            # hình + docx
@@ -272,7 +272,8 @@ class Doc:
         p.add_run().add_picture(str(path), width=Cm(width))
         self.cap("Hình", text)
 
-    def table(self, head: list, rows: list, widths: list, caption: str | None = None, left: tuple = (0,), size=11.5) -> None:
+    def table(self, head: list, rows: list, widths: list, caption: str | None = None, left: tuple = (0,), size=11.5,
+              keep: bool = True) -> None:
         if caption:
             self.cap("Bảng", caption)
         t = self.d.add_table(rows=0, cols=len(head))
@@ -288,7 +289,7 @@ class Doc:
                 p, f = c.paragraphs[0], c.paragraphs[0].paragraph_format
                 f.space_before = f.space_after = Pt(2.5)
                 f.line_spacing = 1.0
-                f.keep_with_next = i == 0 or (len(rows) <= 6 and i < len(rows))
+                f.keep_with_next = i == 0 or (keep and len(rows) <= 6 and i < len(rows))
                 p.alignment = WD_ALIGN_PARAGRAPH.LEFT if i and j in left else WD_ALIGN_PARAGRAPH.CENTER
                 self.runs(p, f"**{v}**" if i == 0 else str(v), size)
                 if i == 0:
@@ -311,6 +312,11 @@ def numbers() -> dict:
     return n
 
 
+def thong_tin() -> dict:
+    f = ROOT / "report" / "thong_tin.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+
+
 def cover(D: Doc) -> None:
     C, R = WD_ALIGN_PARAGRAPH.CENTER, WD_ALIGN_PARAGRAPH.RIGHT
 
@@ -326,14 +332,14 @@ def cover(D: Doc) -> None:
     line("**BÁO CÁO BÀI TẬP LỚN**", 24, before=70, after=4)
     line("**HỆ THỐNG PHÂN TÍCH GIAO THÔNG\nTHÔNG MINH TỪ VIDEO**", 16, after=4)
     line("**Chủ đề: Nhận dạng biển báo giao thông**", 16, after=6)
-    line("[Đề tài ngoài danh mục T01–T08: ghi ý kiến duyệt của giảng viên]", 12, after=28, todo=True)
+    line("(Đề tài tự chọn, ngoài danh mục T01–T08)", 12, after=28)
+    t, dots = thong_tin(), "." * 40
     for k in ("Giảng viên hướng dẫn", "Lớp / Nhóm", "Link mã nguồn", "Link video demo", "Ngày nộp"):
-        line(f"{k}: ........................................", 13, WD_ALIGN_PARAGRAPH.LEFT, after=3)
+        line(f"{k}: {t.get(k, dots)}", 13, WD_ALIGN_PARAGRAPH.LEFT, after=3)
     line("**Danh sách thành viên nhóm**", 13, before=16, after=6)
     D.table(["TT", "Họ và tên", "MSSV", "Vai trò chính", "Đóng góp (%)"],
-            [[1, "", "", "Chuẩn bị dữ liệu, ground truth", ""], [2, "", "", "Phát hiện, cấu hình mô hình", ""],
-             [3, "", "", "Thuật toán đặc thù", ""], [4, "", "", "Tích hợp, kiểm thử, đánh giá", ""],
-             [5, "", "", "", ""], [6, "", "", "", ""]], [1.1, 5, 2.6, 5.4, 2.2], left=(1, 3))
+            [[i, m["ten"], m["mssv"], m["vai_tro"], m["dong_gop"]] for i, m in enumerate(t.get("thanh_vien", []), 1)] or [[1, "", "", "", ""]],
+            [1.1, 5, 2.6, 5.4, 2.2], left=(1, 3))
     s = D.d.sections[0]
     st = D.d.settings.element                                # khung bìa không bao quanh số trang
     st.insert(1 if st[0].tag == qn("w:zoom") else 0, OxmlElement("w:bordersDoNotSurroundFooter"))
@@ -421,7 +427,8 @@ def build(path: Path) -> None:
         f"tránh thiên lệch. Có {sum(scored.values())} biển được tính điểm, gồm {scored['video_01']} biển ở video_01, "
         f"{scored['video_02']} ở video_02 và {scored['video_03']} ở video_03. Một biển nữa ở cuối video_03 chỉ khoảng 12 px nên "
         "không tính.")
-    D.p("[Nhóm rà soát lại nhãn trong data/videos/labels/ rồi ghi người rà soát, ngày và số nhãn đã sửa tại đây]", todo=True)
+    if "ra_soat" in thong_tin():
+        D.p(thong_tin()["ra_soat"])
     D.img(FIG_DIR / "fig_video_data.jpg", "Ground truth (khung xanh) và mép dưới của vùng xử lý (đường vàng) ở video_01 và video_02")
     D.h("2.3. Cách tính đúng, sai", 2)
     D.p("Mỗi biển thật là một sự kiện. Một track được tính đúng (TP) nếu ít nhất 50% số khung của nó trùng lớp và trùng vị trí với "
@@ -558,8 +565,13 @@ def build(path: Path) -> None:
         "không còn hoàn toàn độc lập và kết quả có thể cao hơn thực tế. Muốn kết luận chắc chắn thì phải thử trên video mới.")
 
     D.h("CHƯƠNG 6. PHÂN CÔNG VÀ MINH CHỨNG ĐÓNG GÓP CÁ NHÂN", 1)
-    D.table(["Họ và tên (MSSV)", "Công việc kỹ thuật đã thực hiện", "Minh chứng (file code, commit, dữ liệu)"], [["", "", ""] for _ in range(6)],
-            [4.5, 6.5, 5], "Phân công công việc")
+    cv = thong_tin().get("phan_cong", [])
+    if cv:
+        m = thong_tin()["thanh_vien"][0]
+        D.p(f"Đồ án do một thành viên phụ trách là {m['ten']} ({m['mssv']}). Các phần việc và minh chứng trong mã nguồn được ghi ở Bảng 9; "
+            "minh chứng commit tra được trong lịch sử của kho mã nguồn ở trang bìa.")
+    D.table(["Phần việc", "Công việc kỹ thuật", "Minh chứng (file code, commit, dữ liệu)"], cv or [["", "", ""]],
+            [2.8, 6.2, 7], "Phân công công việc", left=(0, 1, 2), size=11, keep=False)
 
     D.h("CHƯƠNG 7. KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN", 1)
     D.p("Đề tài đã hoàn thành chương trình đọc video MP4, nhận dạng và theo dõi 15 loại biển báo, xuất video chú thích, CSV và ảnh bằng "
@@ -613,9 +625,10 @@ def main() -> None:
     fig_errors(FIG_DIR / "fig_video_errors.jpg")
     for k, (v, t, _) in enumerate(SHOTS, 1):
         cv2.imencode(".jpg", frame_at(OUT / f"{v}_annotated.mp4", t))[1].tofile(str(FIG_DIR / f"fig_video_out{k}.jpg"))
-    build(ROOT / "report" / "bao_cao.docx")
-    ok = update_toc(ROOT / "report" / "bao_cao.docx")
-    print("Đã ghi report/bao_cao.docx" + ("" if ok else " (chưa cập nhật được mục lục: mở bằng Word, nhấn F9)"))
+    out = ROOT / "report" / ("bao_cao_nop.docx" if thong_tin() else "bao_cao.docx")   # bản nộp có tên, MSSV: không lên git
+    build(out)
+    ok = update_toc(out)
+    print(f"Đã ghi report/{out.name}" + ("" if ok else " (chưa cập nhật được mục lục: mở bằng Word, nhấn F9)"))
 
 
 if __name__ == "__main__":

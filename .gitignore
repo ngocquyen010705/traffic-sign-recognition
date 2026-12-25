@@ -17,3 +17,5 @@ data/subset/other.npz
 data/videos/src/
 data/videos/*.mp4
 outputs/*_annotated.mp4
+report/thong_tin.json
+report/bao_cao_nop.docx
